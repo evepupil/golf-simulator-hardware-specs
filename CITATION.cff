@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use this dataset, please cite it as below. Data from GolfSimWiki (https://golfsimwiki.com).
+type: dataset
+title: Golf Simulator Hardware Specs and Costs
+abstract: 'Citation-backed specifications for indoor golf simulator hardware: launch monitors, projectors,
+  enclosures and screens, hitting mats, simulator software and garage accessories. Lengths are in millimeters,
+  weights in grams and prices in USD. Includes room clearance thresholds, 3-year standalone cost, software
+  unlock rules and a per-claim citation file.'
+authors:
+- name: GolfSimWiki
+  website: https://golfsimwiki.com/
+url: https://golfsimwiki.com/
+date-released: '2026-12-14'
+keywords:
+- golf simulator
+- launch monitor
+- golf simulator specs
+- projector
+- hitting mat
+- open data
+- tco
+repository: https://github.com/evepupil/golf-simulator-hardware-specs
+license: MIT
