@@ -35,9 +35,9 @@ Source: [GolfSimWiki](https://golfsimwiki.com/) · [Data page](https://golfsimwi
 
 | File | Format | Rows | Size (KB) |
 |---|---|---|---|
-| `products.csv` | csv | 90 | 52 |
-| `sources.csv` | csv | 1380 | 261 |
-| `catalog.json` | json | 90 | 802 |
+| `products.csv` | csv | 93 | 55 |
+| `sources.csv` | csv | 1502 | 294 |
+| `catalog.json` | json | 93 | 884 |
 
 ## Schema
 
@@ -51,15 +51,15 @@ Source: [GolfSimWiki](https://golfsimwiki.com/) · [Data page](https://golfsimwi
 | `brand_name` | string | 0% | `Carl's Place`, `Chamberlain`, `LiftMaster` |
 | `model_name` | string | 0% | `Carl's Safety Baffles (Ceiling Sky-Shot…`, `Carl's Net Wall Extensions (Pair)`, `RJO101 Ultra-Quiet Wall-Mount Garage Do…` |
 | `availability` | string | 0% | `current`, `discontinued` |
-| `release_year` | integer | 27% | `2022`, `2023`, `2021` |
-| `predecessor_slug` | string | 92% | `flightscope-mevo-plus`, `foresight-gcquad`, `rapsodo-mlm1` |
+| `release_year` | integer | 29% | `2022`, `2023`, `2021` |
+| `predecessor_slug` | string | 91% | `flightscope-mevo-plus`, `foresight-gcquad`, `rapsodo-mlm1` |
 | `msrp_usd` | number | 0% | `42.5`, `139.95`, `549.99` |
 | `base_vendor_annual_usd` | integer | 0% | `0` |
 | `three_year_base_cost_usd` | number | 0% | `42.5`, `139.95`, `549.99` |
-| `software_billing_mode` | string | 89% | `hybrid`, `annual`, `one_time` |
-| `software_annual_usd` | number | 89% | `159.99`, `300`, `0` |
-| `software_lifetime_usd` | number | 98% | `349.99`, `2000` |
-| `last_verified_at` | date | 0% | `2026-12-07`, `2026-12-08`, `2026-12-12` |
+| `software_billing_mode` | string | 86% | `hybrid`, `annual`, `one_time` |
+| `software_annual_usd` | number | 86% | `159.99`, `200`, `300` |
+| `software_lifetime_usd` | number | 97% | `349.99`, `500`, `2000` |
+| `last_verified_at` | date | 0% | `2026-12-07`, `2026-12-08`, `2026-12-19` |
 | `summary_fact` | string | 0% | `Hanging fabric-and-foam ceiling baffles…`, `Weighted-base triangular side shank net…`, `DIY-friendly retail jackshaft garage do…` |
 | `present_parameters_json` | string | 0% | `{"accessory_kind":"ceiling_baffle","sol…`, `{"accessory_kind":"side_netting","solve…`, `{"accessory_kind":"jackshaft_opener","r…` |
 
@@ -73,12 +73,12 @@ Source: [GolfSimWiki](https://golfsimwiki.com/) · [Data page](https://golfsimwi
 | `status_or_level` | string | 0% | `42.5`, `present`, `listing` |
 | `source_kind` | string | 0% | `official`, `retailer`, `manual` |
 | `source_url` | string | 0% | `https://shop.carlofet.com/golf-simulato…`, `https://shop.carlofet.com/golf-simulato…`, `https://shop.carlofet.com/golf-simulato…` |
-| `checked_at` | date | 0% | `2026-12-07`, `2026-12-08`, `2026-12-12` |
+| `checked_at` | date | 0% | `2026-12-07`, `2026-12-08`, `2026-12-19` |
 | `excerpt` | string | 0% | `Carl's Safety Baffles $42.50`, `Safety Baffles hang from the enclosure …`, `Knocks down high-launch shots before st…` |
 
 ### `catalog.json`
 
-Top-level keys: generatedAt (string), brands (30 items), categories (6 items), products (90 items), softwareCompatibility (138 items), retailers (6 items), curatedVsPairs (40 items), guides (10 items), hubs (4 items), spaceRequirementPages (15 items). The columns below describe `products`.
+Top-level keys: generatedAt (string), brands (31 items), categories (6 items), products (93 items), softwareCompatibility (194 items), retailers (6 items), curatedVsPairs (44 items), guides (10 items), hubs (4 items), spaceRequirementPages (15 items). The columns below describe `products`.
 
 | Column | Type | Empty | Examples |
 |---|---|---|---|
@@ -88,19 +88,19 @@ Top-level keys: generatedAt (string), brands (30 items), categories (6 items), p
 | `brandName` | string | 0% | `Carl's Place`, `Chamberlain`, `LiftMaster` |
 | `modelName` | string | 0% | `Carl's Safety Baffles (Ceiling Sky-Shot…`, `Carl's Net Wall Extensions (Pair)`, `RJO101 Ultra-Quiet Wall-Mount Garage Do…` |
 | `availability` | string | 0% | `current`, `discontinued` |
-| `releaseYear` | integer | 27% | `2022`, `2023`, `2021` |
-| `predecessorSlug` | string | 92% | `flightscope-mevo-plus`, `foresight-gcquad`, `rapsodo-mlm1` |
+| `releaseYear` | integer | 29% | `2022`, `2023`, `2021` |
+| `predecessorSlug` | string | 91% | `flightscope-mevo-plus`, `foresight-gcquad`, `rapsodo-mlm1` |
 | `msrpUsd` | number | 0% | `42.5`, `139.95`, `549.99` |
 | `msrpSource` | object | 0% | `{"url": "https://shop.carlofet.com/golf…`, `{"url": "https://shop.carlofet.com/golf…`, `{"url": "https://www.chamberlain.com/wa…` |
 | `baseVendorAnnualUsd` | integer | 0% | `0` |
 | `summaryFact` | string | 0% | `Hanging fabric-and-foam ceiling baffles…`, `Weighted-base triangular side shank net…`, `DIY-friendly retail jackshaft garage do…` |
-| `lastVerifiedAt` | string | 0% | `2026-12-07`, `2026-12-08`, `2026-12-12` |
+| `lastVerifiedAt` | string | 0% | `2026-12-07`, `2026-12-08`, `2026-12-19` |
 | `images` | array | 0% | `[{"sha256": "59560c73487a57c203d90c369f…`, `[{"sha256": "599f4ada9a10728ebabacf906c…`, `[{"sha256": "4cc54d02b54b70e70bee6b39dd…` |
 | `parameters` | object | 0% | `{"accessory_kind": {"status": "present"…`, `{"accessory_kind": {"status": "present"…`, `{"accessory_kind": {"status": "present"…` |
 | `retailerListings` | array | 0% | `[{"retailerId": "carls-place", "url": "…`, `[{"retailerId": "carls-place", "url": "…`, `[{"retailerId": "official", "url": "htt…` |
-| `softwareBillingMode` | string | 89% | `hybrid`, `annual`, `one_time` |
-| `softwareAnnualUsd` | number | 89% | `159.99`, `300`, `0` |
-| `softwareLifetimeUsd` | number | 98% | `349.99`, `2000` |
+| `softwareBillingMode` | string | 86% | `hybrid`, `annual`, `one_time` |
+| `softwareAnnualUsd` | number | 86% | `159.99`, `200`, `300` |
+| `softwareLifetimeUsd` | number | 97% | `349.99`, `500`, `2000` |
 
 ## How it is collected and updated
 
@@ -126,9 +126,9 @@ GolfSimWiki collects and verifies these values and publishes them as open data a
 
 ## Last updated
 
-Data last changed on 2026-12-14.
+Data last changed on 2026-12-21.
 
-Row counts: `products.csv` 90, `sources.csv` 1380, `catalog.json` 90.
+Row counts: `products.csv` 93, `sources.csv` 1502, `catalog.json` 93.
 
 ## Also available on
 

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T17:05:46.257Z",
+  "generatedAt": "2026-12-19T16:43:59.891Z",
   "brands": [
     {
       "slug": "awesome-golf",
@@ -35,6 +35,11 @@
       "name": "Chamberlain",
       "country": "US",
       "websiteUrl": "https://www.chamberlain.com/"
+    },
+    {
+      "slug": "creative-golf",
+      "name": "Creative Golf",
+      "websiteUrl": "https://creativegolf.com/"
     },
     {
       "slug": "fiberbuilt",
@@ -3039,7 +3044,7 @@
       },
       "baseVendorAnnualUsd": 0,
       "summaryFact": "Portable phased-array radar monitor with on-device practice modes; the official page lists $599.99 regular and $499.99 sale. Official indoor setup places it 5 ft behind the ball and at least 10 ft from the net or screen.",
-      "lastVerifiedAt": "2026-12-08",
+      "lastVerifiedAt": "2026-12-19",
       "images": [
         {
           "sha256": "67ab2b693f68b422daa97314c8fffe8648017fd07f938a548f5c21a2429c08ad",
@@ -3063,15 +3068,29 @@
           }
         },
         "battery_hours": {
-          "status": "present",
-          "value": 10,
-          "rawText": "up to 10 hours of battery life",
-          "source": {
-            "url": "https://blueteesgolf.com/products/rainmaker",
-            "kind": "official",
-            "checkedAt": "2026-12-08",
-            "excerpt": "Get through full practice sessions without being tied to a charger. With up to 10 hours of battery life, Rainmaker is built for long range days, backyard sessions, garage setups, and sim rounds that go well past a quick bucket."
-          }
+          "status": "missing",
+          "reason": "conflicting",
+          "note": "Official Blue Tees sources conflict: the Rainmaker product page itself states both \"6+ hours\" (feature badge and FAQ) and \"up to 10 hours\" (battery section), while the official 41-page PDF manual specifies \"Approx. 7 hours\" operating time (5,100 mAh).",
+          "sources": [
+            {
+              "url": "https://blueteesgolf.com/products/rainmaker",
+              "kind": "official",
+              "checkedAt": "2026-12-19",
+              "excerpt": "Rainmaker delivers 6+ hours of battery life, with USB-C charging between sessions."
+            },
+            {
+              "url": "https://blueteesgolf.com/products/rainmaker",
+              "kind": "official",
+              "checkedAt": "2026-12-08",
+              "excerpt": "With up to 10 hours of battery life, Rainmaker is built for long range days, backyard sessions, garage setups, and sim rounds that go well past a quick bucket."
+            },
+            {
+              "url": "https://cdn.shopify.com/s/files/1/0057/8958/1381/files/Rainmaker_Product_Manual_3_rfs.pdf",
+              "kind": "manual",
+              "checkedAt": "2026-12-19",
+              "excerpt": "Approx. 7 hours (may vary by usage)"
+            }
+          ]
         },
         "both_hands_seamless": {
           "status": "missing",
@@ -3081,7 +3100,15 @@
         "club_path": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Club path is listed as a metric, but the reviewed sources do not state whether it is directly measured or calculated."
+          "note": "Club Path is listed among the 12 metrics in the official PDF manual, but neither source states whether it is directly measured or calculated.",
+          "sources": [
+            {
+              "url": "https://cdn.shopify.com/s/files/1/0057/8958/1381/files/Rainmaker_Product_Manual_3_rfs.pdf",
+              "kind": "manual",
+              "checkedAt": "2026-12-19",
+              "excerpt": "Carry Distance Total Distance Ball Speed Club Speed LAUNCH Angle LAUNCH Direction Apex Attack Angle Club Path Total Spin Smash Factor Spin Axis"
+            }
+          ]
         },
         "face_angle": {
           "status": "missing",
@@ -3112,7 +3139,15 @@
         "measures_putting": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "The reviewed product pages do not state whether Rainmaker captures low-speed putts."
+          "note": "The official manual states a 15-340 m (16-372 yd) carry distance measurement range and does not disclose putting capture.",
+          "sources": [
+            {
+              "url": "https://cdn.shopify.com/s/files/1/0057/8958/1381/files/Rainmaker_Product_Manual_3_rfs.pdf",
+              "kind": "manual",
+              "checkedAt": "2026-12-19",
+              "excerpt": "15 – 340 m (16 – 372 yd) carry distance"
+            }
+          ]
         },
         "min_ceiling_height_mm": {
           "status": "missing",
@@ -3192,18 +3227,32 @@
         "spin_axis": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Spin-axis data is listed by the retailer, but the reviewed sources do not state whether it is directly measured or calculated."
+          "note": "Spin Axis is listed among the 12 metrics in the official PDF manual, but neither source states whether it is directly measured or calculated.",
+          "sources": [
+            {
+              "url": "https://cdn.shopify.com/s/files/1/0057/8958/1381/files/Rainmaker_Product_Manual_3_rfs.pdf",
+              "kind": "manual",
+              "checkedAt": "2026-12-19",
+              "excerpt": "Carry Distance Total Distance Ball Speed Club Speed LAUNCH Angle LAUNCH Direction Apex Attack Angle Club Path Total Spin Smash Factor Spin Axis"
+            }
+          ]
         },
         "spin_rate": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Spin is listed as a metric, but the reviewed sources do not say whether total spin is directly measured or calculated.",
+          "note": "Total Spin is listed among the 12 metrics on the product page and PDF manual, but neither states whether it is directly measured or calculated.",
           "sources": [
             {
               "url": "https://blueteesgolf.com/products/rainmaker",
               "kind": "official",
               "checkedAt": "2026-12-08",
               "excerpt": "Rainmaker tracks ball and club metrics including ball speed, club speed, launch angle, spin, carry distance, total distance, and smash factor."
+            },
+            {
+              "url": "https://cdn.shopify.com/s/files/1/0057/8958/1381/files/Rainmaker_Product_Manual_3_rfs.pdf",
+              "kind": "manual",
+              "checkedAt": "2026-12-19",
+              "excerpt": "Carry Distance Total Distance Ball Speed Club Speed LAUNCH Angle LAUNCH Direction Apex Attack Angle Club Path Total Spin Smash Factor Spin Axis"
             }
           ]
         },
@@ -3237,7 +3286,15 @@
         "weight_g": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "The reviewed product information does not state the monitor's standalone weight."
+          "note": "The PDF manual contains an unresolved draft placeholder for weight without confirming standalone monitor weight.",
+          "sources": [
+            {
+              "url": "https://cdn.shopify.com/s/files/1/0057/8958/1381/files/Rainmaker_Product_Manual_3_rfs.pdf",
+              "kind": "manual",
+              "checkedAt": "2026-12-19",
+              "excerpt": "719.7 g / 25.4 oz [TBD: device only vs. device + remote]"
+            }
+          ]
         }
       },
       "retailerListings": [
@@ -3273,7 +3330,7 @@
       },
       "baseVendorAnnualUsd": 0,
       "summaryFact": "Tour-grade 3-camera infrared side-floor monitor sharing Foresight GC3 optics; ball data is free on-device, while third-party GSPro/Awesome Golf access requires $599/yr Foresight+ Gold.",
-      "lastVerifiedAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-19",
       "images": [
         {
           "sha256": "1b0f75e422f7e963e6ac46d2203860924674b000d7039cc588d286f4cd3e5252",
@@ -3488,7 +3545,15 @@
         "unit_to_ball_min_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Official Launch Pro FAQ states 'Place the device on the same level hitting surface as the ball' without specifying an exact lateral distance in inches or mm."
+          "note": "Official Launch Pro User Manual recommends placing the unit approximately 2 feet away from the hitting area, without stating a strict minimum lateral distance.",
+          "sources": [
+            {
+              "url": "https://cdn.shopify.com/s/files/1/0945/9849/6440/files/BushnellGolf_LP_Manual.pdf?v=1780947262",
+              "kind": "manual",
+              "checkedAt": "2026-12-19",
+              "excerpt": "To use your  Launch Pro , place upright approximately 2 feet away from the hitting area."
+            }
+          ]
         },
         "weight_g": {
           "status": "present",
@@ -3798,8 +3863,8 @@
         "excerpt": "FlightScope Mevo Gen2 $1,299"
       },
       "baseVendorAnnualUsd": 0,
-      "summaryFact": "Next-generation Fusion Tracking radar + camera successor to Mevo+ featuring 6-hour USB-C battery, lifetime 8-course E6 bundle, and $0 annual subscription.",
-      "lastVerifiedAt": "2026-12-07",
+      "summaryFact": "2025 vertical Fusion Tracking radar and camera successor to Mevo+ featuring a 500 g chassis, up to 6-hour USB-C battery, ball-less swing speed training, 20 standard ball and club parameters, 8 lifetime E6 Connect courses (Kapalua, Kiawah Island, Torrey Pines, Valderrama; optional $250 12-course expansion), $1,299 regular MSRP with $0 annual vendor subscription, and optional one-time Pro Package (11 advanced parameters incl. Club Path & Face Angle) and Face Impact Location add-ons.",
+      "lastVerifiedAt": "2026-12-19",
       "images": [
         {
           "sha256": "13f312edcb42a1e580ee50f5d9164bcb4a879aaab1547ab3eb0f9c3e7efbe85f",
@@ -3814,23 +3879,23 @@
         "ball_to_screen_min_mm": {
           "status": "present",
           "value": 2438,
-          "rawText": "8 ft minimum",
+          "rawText": "8 ft (2.4 m) minimum ball to net/screen; max hitting surface offset 3 in (76 mm)",
           "source": {
-            "url": "https://flightscope.com/products/mevo-gen2",
-            "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Limited Flight: 7-9 feet sensor to tee distance with 8 feet of ball flight minimum"
+            "url": "https://cdn.shopify.com/s/files/1/0597/2623/3732/files/Mevo-Gen2-User-Manual.pdf?v=1754318935",
+            "kind": "manual",
+            "checkedAt": "2026-12-19",
+            "excerpt": "8’ (2.4m) minimum ball to net"
           }
         },
         "battery_hours": {
           "status": "present",
           "value": 6,
-          "rawText": "up to 6 hours on a full charge",
+          "rawText": "Up to 6 hours on a full charge and in simulator play (3.6VDC / 10.5Ah / 38Wh)",
           "source": {
-            "url": "https://flightscope.com/products/mevo-gen2",
-            "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "battery life is up to 6 hours on a full charge."
+            "url": "https://cdn.shopify.com/s/files/1/0597/2623/3732/files/Mevo-Gen2-User-Manual.pdf?v=1754318935",
+            "kind": "manual",
+            "checkedAt": "2026-12-19",
+            "excerpt": "The battery life is up to 6 hours on a full charge, and up to 6 hours in simulator play."
           }
         },
         "both_hands_seamless": {
@@ -3846,37 +3911,37 @@
         },
         "club_path": {
           "status": "present",
-          "value": true,
-          "rawText": "Club Path measured at impact",
-          "method": "measured",
+          "value": false,
+          "rawText": "Not included on base Mevo Gen2; requires optional one-time FlightScope Pro Package add-on to unlock club path",
+          "method": "unsupported",
           "source": {
-            "url": "https://flightscope.com/pages/flightscope-data-parameters",
+            "url": "https://flightscope.com/pages/faq",
             "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Club Path: measured at impact (X3C, Mevo Gen2, Mevo+ Pro Package)"
+            "checkedAt": "2026-12-19",
+            "excerpt": "Pro Package : Unlocks 11 advanced data parameters, including club path, face angle, vertical/horizontal swing plane, and low point."
           }
         },
         "face_angle": {
           "status": "present",
-          "value": true,
-          "rawText": "Face to Target measured at impact",
-          "method": "measured",
+          "value": false,
+          "rawText": "Not included on base Mevo Gen2; requires optional one-time FlightScope Pro Package add-on to unlock face angle",
+          "method": "unsupported",
           "source": {
-            "url": "https://flightscope.com/pages/flightscope-data-parameters",
+            "url": "https://flightscope.com/pages/faq",
             "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Face to Target: measured at impact (X3C, Mevo Gen2, Mevo+ Pro Package)"
+            "checkedAt": "2026-12-19",
+            "excerpt": "Pro Package : Unlocks 11 advanced data parameters, including club path, face angle, vertical/horizontal swing plane, and low point."
           }
         },
         "hitting_zone_length_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Not published on FlightScope Mevo Gen2 product page."
+          "note": "Neither the official Mevo Gen2 User Manual PDF nor FlightScope FAQ discloses a fixed hitting box length."
         },
         "hitting_zone_width_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Not published on FlightScope Mevo Gen2 product page."
+          "note": "Neither the official Mevo Gen2 User Manual PDF nor FlightScope FAQ discloses a fixed hitting box width."
         },
         "indoor_outdoor": {
           "status": "present",
@@ -3903,17 +3968,17 @@
         "min_ceiling_height_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Official Mevo Gen2 page does not publish a minimum ceiling height."
+          "note": "Official Mevo Gen2 product page, 36-page User Manual PDF, and FAQ do not publish a minimum ceiling height."
         },
         "min_room_depth_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "FlightScope specifies 7–9 ft sensor-to-tee and 8 ft minimum ball flight without impact-screen rear-wall buffer (~16 ft / 4877 mm total room depth with a 12 in screen buffer)."
+          "note": "Official docs specify 7-9 ft (8 ft nominal) sensor-to-tee and 8 ft minimum ball-to-net (~15-17 ft combined) without publishing an official total room depth including screen rear-wall buffer."
         },
         "min_room_width_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Official Mevo Gen2 page gives sensor-to-tee and ball-flight distances without minimum room width."
+          "note": "Official Mevo Gen2 product page, 36-page User Manual PDF, and FAQ do not publish a minimum room width."
         },
         "placement": {
           "status": "present",
@@ -3927,15 +3992,9 @@
           }
         },
         "requires_club_stickers": {
-          "status": "present",
-          "value": false,
-          "rawText": "No club stickers required",
-          "source": {
-            "url": "https://flightscope.com/pages/flightscope-data-parameters",
-            "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Club Speed, Club Path, Face to Target measured at impact via radar."
-          }
+          "status": "missing",
+          "reason": "not_disclosed",
+          "note": "Official Mevo Gen2 manual, product page, FAQ, and data-parameters page specify aluminum ball stickers (or RCT balls) for indoor spin only and do not disclose club stickers."
         },
         "requires_marked_balls": {
           "status": "present",
@@ -3984,15 +4043,9 @@
           }
         },
         "supports_offset_calibration": {
-          "status": "present",
-          "value": true,
-          "rawText": "Built-in alignment camera supports target line calibration",
-          "source": {
-            "url": "https://flightscope.com/products/mevo-gen2",
-            "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Yes, the Mevo Gen2 features a built-in camera."
-          }
+          "status": "missing",
+          "reason": "not_disclosed",
+          "note": "Official Mevo Gen2 manual discusses vertical hitting surface offset (max 3 in / 76 mm) only and does not disclose horizontal off-center hitting-strip target offset calibration."
         },
         "tracking_tech": {
           "status": "present",
@@ -4006,25 +4059,33 @@
           }
         },
         "unit_to_ball_min_mm": {
-          "status": "present",
-          "value": 2134,
-          "rawText": "7 ft minimum (7-9 ft range, 8 ft nominal)",
-          "source": {
-            "url": "https://flightscope.com/products/mevo-gen2",
-            "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Limited Flight: 7-9 feet sensor to tee distance with 8 feet of ball flight minimum"
-          }
+          "status": "missing",
+          "reason": "conflicting",
+          "note": "Official FAQ and product page specify 7-9 ft sensor-to-tee (5 ft putting), while Mevo Gen2 User Manual PDF specifies 8 ft (2.4 m) for full swing (7 ft / 2.1 m putting).",
+          "sources": [
+            {
+              "url": "https://flightscope.com/pages/faq",
+              "kind": "official",
+              "checkedAt": "2026-12-19",
+              "excerpt": "Limited Flight: 7-9 feet sensor to tee distance with 8 feet of ball flight minimum"
+            },
+            {
+              "url": "https://cdn.shopify.com/s/files/1/0597/2623/3732/files/Mevo-Gen2-User-Manual.pdf?v=1754318935",
+              "kind": "manual",
+              "checkedAt": "2026-12-19",
+              "excerpt": "8’ (2.4m) Mevo Gen2 to ball"
+            }
+          ]
         },
         "weight_g": {
           "status": "present",
-          "value": 499,
-          "rawText": "17.6 ounces",
+          "value": 500,
+          "rawText": "17.6 ounces (500 grams)",
           "source": {
-            "url": "https://flightscope.com/products/mevo-gen2",
+            "url": "https://flightscope.com/pages/faq",
             "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Weight: 17.6 ounces"
+            "checkedAt": "2026-12-19",
+            "excerpt": "Weight: 17.6 ounces (500 grams)"
           }
         }
       },
@@ -4058,16 +4119,16 @@
       "availability": "current",
       "releaseYear": 2020,
       "predecessorSlug": null,
-      "msrpUsd": 1099,
+      "msrpUsd": 2299,
       "msrpSource": {
         "url": "https://flightscope.com/products/mevo-plus",
         "kind": "official",
-        "checkedAt": "2026-12-07",
-        "excerpt": "Regular price $2,299; Sale price $1,099 (Final Quantities Available)"
+        "checkedAt": "2026-12-19",
+        "excerpt": "Regular price $2,299 Sale price $1,099 Save $1,200"
       },
       "baseVendorAnnualUsd": 0,
-      "summaryFact": "Proven rear Fusion Tracking radar + camera monitor with $0 annual vendor subscription, bundled 12-course E6 Connect license, and native GSPro/Awesome Golf support (Club Path & Face Angle require optional Pro Package add-on).",
-      "lastVerifiedAt": "2026-12-07",
+      "summaryFact": "Earlier horizontal-chassis Fusion Tracking monitor ($2,299 regular MSRP; $1,099 closeout sale; 465 g weight) bundling a 12-premium-course E6 Connect package (Pebble Beach, St Andrews Old Course, Bethpage Black, Bay Hill, Aviara) with 20+ standard parameters, $0 annual subscription, native GSPro/Awesome Golf support, conflicting official battery ratings (2 hours in LE manual vs. 3 hours online / 1.5 hours in sim play), and optional Pro Package + Face Impact Location upgrades.",
+      "lastVerifiedAt": "2026-12-19",
       "images": [
         {
           "sha256": "29bae8a1d362edfe5e13d6b4e32912a4cf5875a9539bd9b74a00a801a358cc81",
@@ -4091,15 +4152,23 @@
           }
         },
         "battery_hours": {
-          "status": "present",
-          "value": 2,
-          "rawText": "Up to 3 hours range / up to 1.5 hours in simulator play",
-          "source": {
-            "url": "https://flightscope.com/products/mevo-plus",
-            "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Battery life up to 3 hours; up to 1.5 hours in simulator play."
-          }
+          "status": "missing",
+          "reason": "conflicting",
+          "note": "Mevo+ LE User Manual states up to 2 hours on a full charge (1.5 hours in simulator play), while the official Mevo+ product page states up to 3 hours.",
+          "sources": [
+            {
+              "url": "https://cdn.shopify.com/s/files/1/0597/2623/3732/files/Mevo-Plus-LE-User-Manual.pdf?v=1717760363",
+              "kind": "manual",
+              "checkedAt": "2026-12-19",
+              "excerpt": "The battery life is up to 2 hours on a full charge, and up to 1.5 hours in simulator play."
+            },
+            {
+              "url": "https://flightscope.com/products/mevo-plus",
+              "kind": "official",
+              "checkedAt": "2026-12-19",
+              "excerpt": "Battery life up to 3 hours"
+            }
+          ]
         },
         "both_hands_seamless": {
           "status": "present",
@@ -4115,36 +4184,36 @@
         "club_path": {
           "status": "present",
           "value": false,
-          "rawText": "Not included on base $1,099 Mevo+ unit; requires optional FlightScope Pro Package add-on ($699 sale / $1,000 regular upgrade) to unlock measured Club Path",
+          "rawText": "Not included on base Mevo+ unit; requires optional FlightScope Pro Package add-on to unlock measured Club Path (Mevo Gen2 and Mevo+ Pro Package, X3C)",
           "method": "unsupported",
           "source": {
             "url": "https://flightscope.com/pages/flightscope-data-parameters",
             "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Club Path: measured at impact (X3C, Mevo Gen2, Mevo+ Pro Package)"
+            "checkedAt": "2026-12-19",
+            "excerpt": "Club Path The direction of the geometric center of the club relative to the radar’s target line, measured at impact."
           }
         },
         "face_angle": {
           "status": "present",
           "value": false,
-          "rawText": "Not included on base $1,099 Mevo+ unit; requires optional FlightScope Pro Package add-on ($699 sale / $1,000 regular upgrade) to unlock measured Face to Target",
+          "rawText": "Not included on base Mevo+ unit; requires optional FlightScope Pro Package add-on to unlock measured Face to Target (Mevo Gen2 and Mevo+ Pro Package, X3C)",
           "method": "unsupported",
           "source": {
             "url": "https://flightscope.com/pages/flightscope-data-parameters",
             "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Face to Target: measured at impact (X3C, Mevo Gen2, Mevo+ Pro Package)"
+            "checkedAt": "2026-12-19",
+            "excerpt": "Face to Target Direction of the club face relative to the radar’s target line, measured at impact."
           }
         },
         "hitting_zone_length_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "FlightScope Mevo+ page does not specify a fixed hitting zone rectangle."
+          "note": "Official Mevo+ product page and Mevo+ LE User Manual PDF do not disclose a fixed hitting box length."
         },
         "hitting_zone_width_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "FlightScope Mevo+ page does not specify a fixed hitting zone rectangle."
+          "note": "Official Mevo+ product page and Mevo+ LE User Manual PDF do not disclose a fixed hitting box width."
         },
         "indoor_outdoor": {
           "status": "present",
@@ -4171,17 +4240,17 @@
         "min_ceiling_height_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Official Mevo+ product page does not publish a minimum ceiling height."
+          "note": "Official Mevo+ product page and Mevo+ LE User Manual PDF do not publish a minimum ceiling height."
         },
         "min_room_depth_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "FlightScope specifies 7–9 ft sensor-to-tee and 8 ft minimum ball flight without impact-screen rear-wall buffer (~16 ft / 4877 mm total room depth with a 12 in screen buffer)."
+          "note": "Official Mevo+ docs specify 8 ft sensor-to-tee and 8 ft minimum ball flight (13 ft recommended) without publishing a fixed total room depth including screen rear-wall buffer."
         },
         "min_room_width_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "FlightScope specifies sensor-to-tee and ball-flight distances without a room width requirement."
+          "note": "Official Mevo+ product page and Mevo+ LE User Manual PDF do not publish a minimum room width."
         },
         "placement": {
           "status": "present",
@@ -4230,13 +4299,13 @@
         "spin_axis": {
           "status": "present",
           "value": true,
-          "rawText": "Spin axis tracked via Fusion Tracking",
+          "rawText": "Spin Axis tracked via Fusion Tracking (X3C, Mevo+ and Mevo Gen2)",
           "method": "measured",
           "source": {
             "url": "https://flightscope.com/pages/flightscope-data-parameters",
             "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Spin Axis: tilt angle of the golf ball's spin axis"
+            "checkedAt": "2026-12-19",
+            "excerpt": "Spin Axis The axis tilt on the ball to determine the direction of curvature in the ball flight."
           }
         },
         "spin_rate": {
@@ -4252,15 +4321,9 @@
           }
         },
         "supports_offset_calibration": {
-          "status": "present",
-          "value": true,
-          "rawText": "Built-in alignment camera supports target line calibration",
-          "source": {
-            "url": "https://flightscope.com/products/mevo-plus",
-            "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Mevo+ has a built-in camera for sensor alignment and video capture."
-          }
+          "status": "missing",
+          "reason": "not_disclosed",
+          "note": "Built-in alignment camera aligns straight down the target line through the ball (LE manual p.15); official docs do not disclose an off-center hitting-strip offset calibration setting."
         },
         "tracking_tech": {
           "status": "present",
@@ -4274,25 +4337,33 @@
           }
         },
         "unit_to_ball_min_mm": {
-          "status": "present",
-          "value": 2134,
-          "rawText": "7 ft minimum (7-9 ft indoor full swing)",
-          "source": {
-            "url": "https://flightscope.com/products/mevo-plus",
-            "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Indoor Full Swing: 7-9 feet sensor to tee distance with 13 feet of ball flight recommended"
-          }
+          "status": "missing",
+          "reason": "conflicting",
+          "note": "Official Mevo+ product page lists both 7-9 ft sensor-to-tee (Indoor Full Swing FAQ) and 8 ft sensor-to-tee (Limited Flight specs and LE User Manual p.14).",
+          "sources": [
+            {
+              "url": "https://flightscope.com/products/mevo-plus",
+              "kind": "official",
+              "checkedAt": "2026-12-19",
+              "excerpt": "Indoor Full Swing : 7-9 feet sensor to tee distance with 13 feet of ball flight recommended"
+            },
+            {
+              "url": "https://flightscope.com/products/mevo-plus",
+              "kind": "official",
+              "checkedAt": "2026-12-19",
+              "excerpt": "Limited Flight: 8 feet sensor to tee with 8-13 feet ball flight. Aluminum stickers required."
+            }
+          ]
         },
         "weight_g": {
           "status": "present",
-          "value": 454,
-          "rawText": "16 ounces",
+          "value": 465,
+          "rawText": "1 lb / 465 g (manual spec table; product page rounds to 16 oz)",
           "source": {
-            "url": "https://flightscope.com/products/mevo-plus",
-            "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Weight: 16 ounces"
+            "url": "https://cdn.shopify.com/s/files/1/0597/2623/3732/files/Mevo-Plus-LE-User-Manual.pdf?v=1717760363",
+            "kind": "manual",
+            "checkedAt": "2026-12-19",
+            "excerpt": "1lb / 465g"
           }
         }
       },
@@ -4621,7 +4692,7 @@
       },
       "baseVendorAnnualUsd": 0,
       "summaryFact": "Dual-camera, side-floor photometric monitor that directly measures seven ball-impact parameters and does not support club data. Foresight Premier course play requires Silver ($199/yr) plus Course Pass ($295/yr), totaling $494/yr; the current new-device offer includes one year of Silver and Course Pass. GSPro use requires Foresight+ Gold ($599/yr) plus a separate GSPro subscription ($250/yr).",
-      "lastVerifiedAt": "2026-12-08",
+      "lastVerifiedAt": "2026-12-19",
       "images": [
         {
           "sha256": "e4f06d554a92492196e68d6473acd96d983d300158d29e34a6911a4351d710e1",
@@ -4650,9 +4721,15 @@
           }
         },
         "both_hands_seamless": {
-          "status": "missing",
-          "reason": "not_disclosed",
-          "note": "The official page says the unit works for right- and left-handed golfers but does not say whether it can remain in place when switching hands."
+          "status": "present",
+          "value": false,
+          "rawText": "GC2 must be physically moved to the opposite side of the hitting area and Handedness switched in the Foresight App",
+          "source": {
+            "url": "https://help.foresightsports.com/hc/en-us/articles/56196285206163-How-Do-I-Set-Up-the-GC2-for-Left-Handed-Golfers",
+            "kind": "official",
+            "checkedAt": "2026-12-19",
+            "excerpt": "When switching between right-handed and left-handed play, you need to physically move the GC2 to the opposite side of the hitting area and change the Handedness setting in the Foresight App."
+          }
         },
         "club_path": {
           "status": "present",
@@ -4681,12 +4758,28 @@
         "hitting_zone_length_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "The official comparison table gives the hitting-zone area as 123 sq in but does not disclose its length; no dimensions are inferred."
+          "note": "The official comparison table gives the hitting-zone area as 123 sq in and the GC2 hitting-surface guide describes a triangular hit zone with one 16-inch edge, without disclosing rectangular length.",
+          "sources": [
+            {
+              "url": "https://help.foresightsports.com/hc/en-us/articles/56228934213907",
+              "kind": "official",
+              "checkedAt": "2026-12-19",
+              "excerpt": "The hit zone is a triangle on the ground directly in front of the GC2 cameras. It starts narrow at the front of the device and widens as it extends away. One edge measures 16 inches."
+            }
+          ]
         },
         "hitting_zone_width_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "The official comparison table gives the hitting-zone area as 123 sq in but does not disclose its width; no dimensions are inferred."
+          "note": "The official comparison table gives the hitting-zone area as 123 sq in and the GC2 hitting-surface guide describes a triangular hit zone with one 16-inch edge, without disclosing rectangular width.",
+          "sources": [
+            {
+              "url": "https://help.foresightsports.com/hc/en-us/articles/56228934213907",
+              "kind": "official",
+              "checkedAt": "2026-12-19",
+              "excerpt": "The hit zone is a triangle on the ground directly in front of the GC2 cameras. It starts narrow at the front of the device and widens as it extends away. One edge measures 16 inches."
+            }
+          ]
         },
         "indoor_outdoor": {
           "status": "present",
@@ -4790,9 +4883,15 @@
           }
         },
         "supports_offset_calibration": {
-          "status": "missing",
-          "reason": "not_disclosed",
-          "note": "The official GC2 page does not disclose support for offset calibration."
+          "status": "present",
+          "value": true,
+          "rawText": "Target alignment adjustable up to +/-10 degrees using the included alignment stick",
+          "source": {
+            "url": "https://help.foresightsports.com/hc/en-us/articles/56164099323539",
+            "kind": "official",
+            "checkedAt": "2026-12-19",
+            "excerpt": "On the GC2, target alignment can be adjusted up to ±10° from the default alignment."
+          }
         },
         "tracking_tech": {
           "status": "present",
@@ -4855,7 +4954,7 @@
       },
       "baseVendorAnnualUsd": 0,
       "summaryFact": "Triscopic 3-camera photometric floor monitor with unlocked on-device ball and club data out of the box; current $3,999 standalone unit uses Foresight+ Gold ($599/yr) for third-party integrations.",
-      "lastVerifiedAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-19",
       "images": [
         {
           "sha256": "2fc66d09d1b0172057b8b116221e34be68b8a47bba694ed12eb123bef59ae3b6",
@@ -5070,7 +5169,15 @@
         "unit_to_ball_min_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Foresight GC3 official product page does not publish exact lateral unit-to-ball distance."
+          "note": "Official GC3 User Manual recommends placing the unit approximately 2 feet away from the hitting area, without stating a strict minimum lateral distance.",
+          "sources": [
+            {
+              "url": "https://support.foresightsports.com/gc3-user-manual",
+              "kind": "manual",
+              "checkedAt": "2026-12-19",
+              "excerpt": "To use your GC3, place upright approximately 2 feet away from the hitting area. If you are using a hitting mat, make sure the GC3 is raised to the same level as the hitting surface."
+            }
+          ]
         },
         "weight_g": {
           "status": "present",
@@ -5123,7 +5230,7 @@
       },
       "baseVendorAnnualUsd": 0,
       "summaryFact": "Tour-benchmark Quadrascopic 4-camera floor launch monitor with 252 sq in hitting zone, field-swappable battery, and direct measurement of face angle, lie, loft, and impact location.",
-      "lastVerifiedAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-19",
       "images": [
         {
           "sha256": "ab07cec01e8a1367f4ac7e9c4144287e1543fa02d6cbf0a725768af7fa029889",
@@ -5338,7 +5445,15 @@
         "unit_to_ball_min_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Official GCQuad product page does not publish exact lateral unit-to-ball distance."
+          "note": "Official GCQuad EPA Putting Guide recommends placing the unit approximately 22 in away from the hitting area, without stating a strict minimum lateral distance.",
+          "sources": [
+            {
+              "url": "https://support.foresightsports.com/sites/default/files/downloads/2021/EPA%20Putting%20Guide%20%26%20Glossary.pdf",
+              "kind": "manual",
+              "checkedAt": "2026-12-19",
+              "excerpt": "To set up the GCQuad, place the device upright on a level surface approximately 22” away from the hitting area."
+            }
+          ]
         },
         "weight_g": {
           "status": "present",
@@ -5391,7 +5506,7 @@
       },
       "baseVendorAnnualUsd": 0,
       "summaryFact": "Lighter 2.86 kg evolution of GCQuad adding touchscreen UI, ball-less swing speed training, 7-9 hour battery, and onboard session storage.",
-      "lastVerifiedAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-19",
       "images": [
         {
           "sha256": "f8a0ee2297dbbef7df6d9d8aeed5cc239ffbcdf46fb8d1c71439f0b4e7583945",
@@ -5488,23 +5603,15 @@
           }
         },
         "measures_putting": {
-          "status": "missing",
-          "reason": "conflicting",
-          "note": "Official QuadMAX product description states Essential Putting Analysis comes bundled, whereas the comparison table on the same official page marks Essential Putting Analysis as optional.",
-          "sources": [
-            {
-              "url": "https://www.foresightsports.com/products/quadmax-launch-monitor",
-              "kind": "official",
-              "checkedAt": "2026-12-07",
-              "excerpt": "Product description: Essential Putting Analysis included with QuadMAX"
-            },
-            {
-              "url": "https://www.foresightsports.com/products/quadmax-launch-monitor",
-              "kind": "official",
-              "checkedAt": "2026-12-07",
-              "excerpt": "Comparison table: Essential Putting Analysis — Optional"
-            }
-          ]
+          "status": "present",
+          "value": true,
+          "rawText": "Essential Putting Analysis included with QuadMAX on the official product page and documented as Putting Mode in the QuadMAX User Manual (available as an add-on if not pre-enabled): https://support.foresightsports.com/quadmax-user-manual",
+          "source": {
+            "url": "https://www.foresightsports.com/products/quadmax-launch-monitor",
+            "kind": "official",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Fully equipped with Clubhead Measurement and Essential Putting Analysis, it captures precise ball and club data with every shot."
+          }
         },
         "min_ceiling_height_mm": {
           "status": "missing",
@@ -5614,7 +5721,15 @@
         "unit_to_ball_min_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Official QuadMAX page does not publish lateral unit-to-ball distance."
+          "note": "Official QuadMAX User Manual states the center of the hitting zone sits approximately 22 in from the front of the unit (14 in x 14 in club mode / 18 in x 14 in ball-only mode), without specifying a hard minimum edge distance.",
+          "sources": [
+            {
+              "url": "https://support.foresightsports.com/quadmax-user-manual",
+              "kind": "manual",
+              "checkedAt": "2026-12-19",
+              "excerpt": "The center of the zone sits approximately 22” from the front of the QuadMAX, and the zone varies in size depending on the mode. The zone is approximately 14” x 14” with Club Tracking enabled, and 18” x 14” with Club Tracking disabled."
+            }
+          ]
         },
         "weight_g": {
           "status": "present",
@@ -5660,14 +5775,14 @@
       "predecessorSlug": null,
       "msrpUsd": 4999,
       "msrpSource": {
-        "url": "https://www.fullswinggolf.com/kit-launch-monitor/",
+        "url": "https://store.fullswinggolf.com/products/kit-launch-monitor",
         "kind": "official",
-        "checkedAt": "2026-12-07",
-        "excerpt": "Full Swing KIT $4,999"
+        "checkedAt": "2026-12-19",
+        "excerpt": "Sale price $4,999.00"
       },
       "baseVendorAnnualUsd": 0,
       "summaryFact": "5D machine-learning radar + 4K swing camera with OLED display, 5-hour battery, 16 unlocked club and ball radar metrics, and $0 fee to connect to GSPro.",
-      "lastVerifiedAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-19",
       "images": [
         {
           "sha256": "361ef222b150cc6a8f3a510ee6569835a0d88dd26962c136a869336e89be76d7",
@@ -5879,9 +5994,15 @@
           }
         },
         "weight_g": {
-          "status": "missing",
-          "reason": "not_disclosed",
-          "note": "Official Full Swing KIT product page does not publish unit weight."
+          "status": "present",
+          "value": 1800,
+          "rawText": "4.0 lbs (1.8 kg) bare unit weight (case + charger 5.7 lbs; package 8.4 lbs)",
+          "source": {
+            "url": "https://store.fullswinggolf.com/products/kit-launch-monitor",
+            "kind": "official",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Unit Weight: 4.0 lbs (1.8 kg)"
+          }
         }
       },
       "retailerListings": [
@@ -5916,14 +6037,14 @@
       "predecessorSlug": null,
       "msrpUsd": 599.99,
       "msrpSource": {
-        "url": "https://www.playbetter.com/products/garmin-approach-g82-launch-monitor-golf-gps",
-        "kind": "retailer",
-        "checkedAt": "2026-12-08",
-        "excerpt": "Original price $599.99; Current price $499.99"
+        "url": "https://www.garmin.com/en-US/p/1350097/",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "$599.99 USD Save$100.00 USD"
       },
       "baseVendorAnnualUsd": 0,
-      "summaryFact": "Garmin lists the handheld at 84.3 x 160.5 x 21.8 mm and 308 g, with an IPX7 water rating and radar-based range practice. It describes putting training but does not disclose mat-based low-speed putting capture or simulator-room dimensions.",
-      "lastVerifiedAt": "2026-12-08",
+      "summaryFact": "Handheld 5-inch GPS golf unit with side-placed Doppler radar for driving-range speed/tempo/carry estimates and putting stroke metrics; does not detect ball spin or launch angle, and has no official GSPro or Awesome Golf simulator support.",
+      "lastVerifiedAt": "2026-12-19",
       "images": [
         {
           "sha256": "dc2ac825c6de811eb000f0c8fb7002356d14b79f228b069d0f20b1462c9d35ff",
@@ -5959,12 +6080,12 @@
         "club_path": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Garmin's published Launch Monitor Metrics list does not state support for club path."
+          "note": "Not listed in Approach G82 product specs or 34-page Owner's Manual radar metrics."
         },
         "face_angle": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Garmin's published Launch Monitor Metrics list does not state support for face angle."
+          "note": "Not listed in Approach G82 product specs or 34-page Owner's Manual radar metrics."
         },
         "hitting_zone_length_mm": {
           "status": "missing",
@@ -5979,12 +6100,18 @@
         "indoor_outdoor": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "The U.S. product page does not specify a rated indoor or outdoor operating environment."
+          "note": "Neither the U.S. product page nor the 34-page Owner's Manual explicitly states rated indoor simulator operation."
         },
         "measures_putting": {
-          "status": "missing",
-          "reason": "not_disclosed",
-          "note": "Garmin's phrase \"Putting training\" does not establish low-speed putt tracking on a mat or simulator surface; the U.S. product page does not disclose that capability."
+          "status": "present",
+          "value": true,
+          "rawText": "Handheld Putting Training stroke mode (no simulator round play) tracks stroke length, ball and club speed, and tempo (placed 0.85-1.15 m / 35-45 in from ball)",
+          "source": {
+            "url": "https://www8.garmin.com/manuals/webhelp/GUID-39C10EC9-3CDF-406D-9BC9-8F490036536A/EN-US/Approach_G82_OM_EN-US.pdf",
+            "kind": "manual",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Putting Training: Provides putting metrics, including stroke length, ball and club speed, and tempo"
+          }
         },
         "min_ceiling_height_mm": {
           "status": "missing",
@@ -6002,9 +6129,15 @@
           "note": "The U.S. product page describes range and putting practice but publishes no room-width requirement."
         },
         "placement": {
-          "status": "missing",
-          "reason": "not_disclosed",
-          "note": "Garmin says the included stand rests on a golf ball to position the unit, but does not state the unit's direction or distance relative to the ball."
+          "status": "present",
+          "value": "side_floor",
+          "rawText": "On the ground within 0.3 m (1 ft) of the driving ball, in line with and on the same level as golfer and ball",
+          "source": {
+            "url": "https://www8.garmin.com/manuals/webhelp/GUID-39C10EC9-3CDF-406D-9BC9-8F490036536A/EN-US/Approach_G82_OM_EN-US.pdf",
+            "kind": "manual",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Place the device on the ground within 0.3 m (1 ft.) of the driving ball, in line with and on the same level as you and the ball."
+          }
         },
         "requires_club_stickers": {
           "status": "missing",
@@ -6017,19 +6150,39 @@
           "note": "The U.S. product page does not state whether marked balls are required."
         },
         "requires_pc": {
-          "status": "missing",
-          "reason": "not_disclosed",
-          "note": "The page describes a handheld touchscreen but does not explicitly state PC requirements for launch-monitor operation."
+          "status": "present",
+          "value": false,
+          "rawText": "Standalone 5-inch touchscreen handheld displaying Driving Range, Putting Training, and Bag Mapping radar metrics on-device",
+          "source": {
+            "url": "https://www8.garmin.com/manuals/webhelp/GUID-39C10EC9-3CDF-406D-9BC9-8F490036536A/EN-US/Approach_G82_OM_EN-US.pdf",
+            "kind": "manual",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Driving Range: Provides radar ball and swing metrics, including estimated carry and roll, club head speed, ball speed, smash factor, and swing tempo"
+          }
         },
         "spin_axis": {
-          "status": "missing",
-          "reason": "not_disclosed",
-          "note": "Garmin's published Launch Monitor Metrics list does not state support for spin axis."
+          "status": "present",
+          "value": false,
+          "rawText": "Owner's Manual states ball spin and launch angle cannot be detected by the device",
+          "method": "unsupported",
+          "source": {
+            "url": "https://www8.garmin.com/manuals/webhelp/GUID-39C10EC9-3CDF-406D-9BC9-8F490036536A/EN-US/Approach_G82_OM_EN-US.pdf",
+            "kind": "manual",
+            "checkedAt": "2026-12-19",
+            "excerpt": "The roll factor varies due to differences in balls, clubs, and surface conditions, as well as ball spin and launch angle. These factors cannot be detected by the device."
+          }
         },
         "spin_rate": {
-          "status": "missing",
-          "reason": "not_disclosed",
-          "note": "Garmin's published Launch Monitor Metrics list does not state support for total spin rate."
+          "status": "present",
+          "value": false,
+          "rawText": "Owner's Manual states ball spin and launch angle cannot be detected by the device",
+          "method": "unsupported",
+          "source": {
+            "url": "https://www8.garmin.com/manuals/webhelp/GUID-39C10EC9-3CDF-406D-9BC9-8F490036536A/EN-US/Approach_G82_OM_EN-US.pdf",
+            "kind": "manual",
+            "checkedAt": "2026-12-19",
+            "excerpt": "The roll factor varies due to differences in balls, clubs, and surface conditions, as well as ball spin and launch angle. These factors cannot be detected by the device."
+          }
         },
         "supports_offset_calibration": {
           "status": "missing",
@@ -6050,7 +6203,21 @@
         "unit_to_ball_min_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "The page describes an included radar stand but does not publish a numerical device-to-ball setback."
+          "note": "Manual specifies \"within 0.3 m (1 ft.)\" for driving/bag mapping and \"within 0.85 to 1.15 m (35 to 45 in.)\" for putting training (plus 0.15-0.25 m forward/back offset), rather than a single minimum setback.",
+          "sources": [
+            {
+              "url": "https://www8.garmin.com/manuals/webhelp/GUID-39C10EC9-3CDF-406D-9BC9-8F490036536A/EN-US/Approach_G82_OM_EN-US.pdf",
+              "kind": "manual",
+              "checkedAt": "2026-12-19",
+              "excerpt": "Place the device on the ground within 0.3 m (1 ft.) of the driving ball, in line with and on the same level as you and the ball."
+            },
+            {
+              "url": "https://www8.garmin.com/manuals/webhelp/GUID-39C10EC9-3CDF-406D-9BC9-8F490036536A/EN-US/Approach_G82_OM_EN-US.pdf",
+              "kind": "manual",
+              "checkedAt": "2026-12-19",
+              "excerpt": "Place the device on the ground within 0.85 to 1.15 m (35 to 45 in.) of the putting ball."
+            }
+          ]
         },
         "weight_g": {
           "status": "present",
@@ -6097,7 +6264,7 @@
       },
       "baseVendorAnnualUsd": 0,
       "summaryFact": "Pocket-sized rear Doppler radar launch monitor weighing 148 g with 10-hour battery life and $0 vendor unlock fee for GSPro, Awesome Golf, and E6 Connect.",
-      "lastVerifiedAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-19",
       "images": [
         {
           "sha256": "1f14c55f274b0ae39b78243d485df8b6cc3c963fe4766e09a22d75f82e6008de",
@@ -6112,12 +6279,12 @@
         "ball_to_screen_min_mm": {
           "status": "present",
           "value": 2438,
-          "rawText": "8 ft",
+          "rawText": "At least 8 ft (2.4 m) from tee to net indoors",
           "source": {
             "url": "https://www8.garmin.com/manuals/webhelp/GUID-E2BBF6BE-4276-436F-B697-59ABEFD61933/EN-US/Approach_R10_OM_EN-US.pdf",
             "kind": "manual",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Allow at least 2.4 m (8 ft.) between the tee and the net."
+            "checkedAt": "2026-12-19",
+            "excerpt": "NOTE: The tee location must be at least 8 ft. (2.4 m) away from the net when playing indoors."
           }
         },
         "battery_hours": {
@@ -6167,14 +6334,26 @@
           }
         },
         "hitting_zone_length_mm": {
-          "status": "missing",
-          "reason": "not_disclosed",
-          "note": "Garmin does not publish an explicit hitting box width/length dimension."
+          "status": "present",
+          "value": 610,
+          "rawText": "2 ft (0.6 m) deep hitting area starting 6 ft (1.8 m) from launch monitor",
+          "source": {
+            "url": "https://www8.garmin.com/manuals/webhelp/GUID-E2BBF6BE-4276-436F-B697-59ABEFD61933/EN-US/Approach_R10_OM_EN-US.pdf",
+            "kind": "manual",
+            "checkedAt": "2026-12-19",
+            "excerpt": "within a 2 x 2 ft. (0.6 x 0.6 m) hitting area that begins 6 ft. (1.8 m) from the launch monitor."
+          }
         },
         "hitting_zone_width_mm": {
-          "status": "missing",
-          "reason": "not_disclosed",
-          "note": "Garmin does not publish an explicit hitting box width/length dimension."
+          "status": "present",
+          "value": 610,
+          "rawText": "2 ft (0.6 m) wide hitting area (up to 1 ft either side of target line)",
+          "source": {
+            "url": "https://www8.garmin.com/manuals/webhelp/GUID-E2BBF6BE-4276-436F-B697-59ABEFD61933/EN-US/Approach_R10_OM_EN-US.pdf",
+            "kind": "manual",
+            "checkedAt": "2026-12-19",
+            "excerpt": "If necessary, you can move the tee location up to 1 ft. (0.3 m) on either side of the target line, within a 2 x 2 ft. (0.6 x 0.6 m) hitting area that begins 6 ft. (1.8 m) from the launch monitor."
+          }
         },
         "indoor_outdoor": {
           "status": "present",
@@ -6190,28 +6369,28 @@
         "measures_putting": {
           "status": "present",
           "value": false,
-          "rawText": "Putting not measured by R10 radar",
+          "rawText": "No putting in virtual rounds on Approach R10; 0 to 3 strokes added based on approach proximity",
           "source": {
-            "url": "https://www.garmin.com/en-US/p/695391/",
-            "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Putting is not tracked on Approach R10."
+            "url": "https://www8.garmin.com/manuals/webhelp/GUID-E2BBF6BE-4276-436F-B697-59ABEFD61933/EN-US/Approach_R10_OM_EN-US.pdf",
+            "kind": "manual",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Because there is no putting in a virtual round, additional strokes are added based on how accurate you are with your approach shot."
           }
         },
         "min_ceiling_height_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Official Garmin specifications do not publish a minimum ceiling height."
+          "note": "Official Approach R10 Owner's Manual instructs ensuring adequate ceiling height without publishing a numerical minimum."
         },
         "min_room_depth_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Garmin manual specifies 6–8 ft behind ball and at least 8 ft ball-to-net without impact-screen rear-wall buffer (~15 ft / 4572 mm total room depth when adding a 12 in screen buffer)."
+          "note": "Official Approach R10 Owner's Manual specifies 6-8 ft behind the ball plus at least 8 ft ball-to-net (~14-16 ft combined) without a fixed total room depth including screen rear-wall buffer."
         },
         "min_room_width_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Garmin product page and manual specify sensor-to-ball and ball-to-net distances without stating a minimum room width."
+          "note": "Official Approach R10 Owner's Manual does not publish a minimum room width."
         },
         "placement": {
           "status": "present",
@@ -6306,12 +6485,12 @@
         "unit_to_ball_min_mm": {
           "status": "present",
           "value": 1829,
-          "rawText": "6 ft (6-8 ft range)",
+          "rawText": "6 ft (1.8 m) minimum (6 to 8 ft range behind tee)",
           "source": {
             "url": "https://www8.garmin.com/manuals/webhelp/GUID-E2BBF6BE-4276-436F-B697-59ABEFD61933/EN-US/Approach_R10_OM_EN-US.pdf",
             "kind": "manual",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Place the launch monitor 1.8 to 2.4 m (6 to 8 ft.) behind the ball."
+            "checkedAt": "2026-12-19",
+            "excerpt": "3 Place the launch monitor on the ground between 6 ft. and 8 ft. (1.8 m and 2.4 m) behind the tee location."
           }
         },
         "weight_g": {
@@ -6331,12 +6510,6 @@
           "retailerId": "official",
           "url": "https://www.garmin.com/en-US/p/695391/",
           "label": "Garmin Official",
-          "checkedAt": "2026-12-07"
-        },
-        {
-          "retailerId": "playbetter",
-          "url": "https://www.playbetter.com/products/garmin-approach-r10-portable-golf-launch-monitor",
-          "label": "PlayBetter",
           "checkedAt": "2026-12-07"
         },
         {
@@ -6365,7 +6538,7 @@
       },
       "baseVendorAnnualUsd": 0,
       "summaryFact": "Standalone 3-camera side-floor launch monitor with built-in 10-inch touchscreen, HDMI output, putting tracking, and $0 third-party unlock fee.",
-      "lastVerifiedAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-19",
       "images": [
         {
           "sha256": "94a848a18430b485f435ee7fa8d301f8baa391bba0915950d2ba52235fe8cfa5",
@@ -6380,7 +6553,7 @@
         "ball_to_screen_min_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Garmin R50 specification page does not publish minimum ball-to-screen distance."
+          "note": "Official Approach R50 Owner's Manual instructs ensuring adequate free space behind the net/screen but does not publish a numerical minimum ball-to-screen distance."
         },
         "battery_hours": {
           "status": "present",
@@ -6431,12 +6604,12 @@
         "hitting_zone_length_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Hitting zone dimensions not published on Garmin R50 spec sheet."
+          "note": "Official Approach R50 Owner's Manual notes the hitting area shape varies depending on whether club data is enabled and does not publish fixed dimensions. (Retailer Shop Indoor Golf lists \"3.75\\\" long x 8\\\" wide\".)"
         },
         "hitting_zone_width_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Hitting zone dimensions not published on Garmin R50 spec sheet."
+          "note": "Official Approach R50 Owner's Manual notes the hitting area shape varies depending on whether club data is enabled and does not publish fixed dimensions. (Retailer Shop Indoor Golf lists \"3.75\\\" long x 8\\\" wide\".)"
         },
         "indoor_outdoor": {
           "status": "present",
@@ -6463,17 +6636,17 @@
         "min_ceiling_height_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Garmin R50 specification page does not publish minimum ceiling height."
+          "note": "Official Approach R50 Owner's Manual advises adequate ceiling height for unobstructed backswing and follow-through without publishing a numerical minimum."
         },
         "min_room_depth_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Garmin R50 specification page does not publish minimum room depth."
+          "note": "Official Approach R50 spec sheet and 20-page Owner's Manual PDF do not publish a minimum room depth."
         },
         "min_room_width_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Garmin R50 specification page does not publish minimum room width."
+          "note": "Official Approach R50 spec sheet and 20-page Owner's Manual PDF do not publish a minimum room width."
         },
         "placement": {
           "status": "present",
@@ -6546,12 +6719,12 @@
         "supports_offset_calibration": {
           "status": "present",
           "value": true,
-          "rawText": "Target alignment and offset supported in simulator setup",
+          "rawText": "Target alignment adjusts up to 10 degrees left/right; external display also supports Center Line Offset (manual p.11, p.15)",
           "source": {
-            "url": "https://www.garmin.com/en-US/p/736810/",
-            "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Built-in golf simulator with target alignment and HDMI output."
+            "url": "https://www8.garmin.com/manuals/webhelp/GUID-D31AA1A2-C026-46EB-9699-FA94F1E8AF0B/EN-US/Approach_R50_OM_EN-US.pdf",
+            "kind": "manual",
+            "checkedAt": "2026-12-19",
+            "excerpt": "You can adjust the target alignment up to 10 degrees to the left or right. This allows you to aim at targets diagonal from the tee without having to physically realign the launch monitor."
           }
         },
         "tracking_tech": {
@@ -6566,9 +6739,15 @@
           }
         },
         "unit_to_ball_min_mm": {
-          "status": "missing",
-          "reason": "not_disclosed",
-          "note": "Garmin R50 specification page does not state an exact lateral distance to ball."
+          "status": "present",
+          "value": 457,
+          "rawText": "Approximately 1.5 ft (0.5 m) to the side of the tee location",
+          "source": {
+            "url": "https://www8.garmin.com/manuals/webhelp/GUID-D31AA1A2-C026-46EB-9699-FA94F1E8AF0B/EN-US/Approach_R50_OM_EN-US.pdf",
+            "kind": "manual",
+            "checkedAt": "2026-12-19",
+            "excerpt": "You must place the launch monitor approximately 1.5 ft. (0.5 m) to the side of the tee location."
+          }
         },
         "weight_g": {
           "status": "present",
@@ -7401,7 +7580,7 @@
       },
       "baseVendorAnnualUsd": 0,
       "summaryFact": "AI-powered dual-camera ceiling-mounted overhead launch monitor requiring zero marked balls, zero club stickers, and $0 recurring annual vendor fees for GSPro.",
-      "lastVerifiedAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-19",
       "images": [
         {
           "sha256": "5dbd1f81a6c57c1dee0bc2bb697977e9738fb4cb00e30ba542e409496877c4db",
@@ -7414,15 +7593,17 @@
       ],
       "parameters": {
         "ball_to_screen_min_mm": {
-          "status": "present",
-          "value": 2743,
-          "rawText": "9-10 ft recommended tee to screen",
-          "source": {
-            "url": "https://shopindoorgolf.com/products/protee-vx-launch-monitor",
-            "kind": "retailer",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Recommended hitting distance: 9 to 10 feet from impact screen."
-          }
+          "status": "missing",
+          "reason": "not_applicable",
+          "note": "Official ProTee VX setup guide states there is no required minimum distance from the impact screen to the hitting area.",
+          "sources": [
+            {
+              "url": "https://proteevx.com/setup/",
+              "kind": "official",
+              "checkedAt": "2026-12-19",
+              "excerpt": "The VX does not require a specific distance from the impact screen to the hitting area."
+            }
+          ]
         },
         "battery_hours": {
           "status": "missing",
@@ -7520,9 +7701,15 @@
           }
         },
         "min_room_depth_mm": {
-          "status": "missing",
-          "reason": "not_disclosed",
-          "note": "Official ProTee VX page does not specify a fixed minimum room depth."
+          "status": "present",
+          "value": 4877,
+          "rawText": "16 ft minimum room depth (Rain or Shine Golf specs; proteevx.com/setup notes no fixed ball-to-screen requirement)",
+          "source": {
+            "url": "https://www.rainorshinegolf.com/products/protee-vx-launch-monitor",
+            "kind": "retailer",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Space Requirements | 9 to 10 ft ceiling height · 16 ft minimum room depth"
+          }
         },
         "min_room_width_mm": {
           "status": "missing",
@@ -7621,25 +7808,33 @@
         },
         "unit_to_ball_min_mm": {
           "status": "present",
-          "value": 1016,
-          "rawText": "~40 in (3 ft 4 in) forward of tee on ceiling",
+          "value": 1000,
+          "rawText": "100 cm / 3'4\" (1016 mm) forward of hitting area center at 9 ft ceiling; 110 cm / 3'7\" at 10 ft ceiling",
           "source": {
-            "url": "https://shopindoorgolf.com/products/protee-vx-launch-monitor",
-            "kind": "retailer",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Mounts on ceiling approximately 3'4\" to 3'8\" in front of the tee."
+            "url": "https://proteevx.com/setup/",
+            "kind": "official",
+            "checkedAt": "2026-12-19",
+            "excerpt": "The width shown in the image below (110cm/3'7\" and 100cm/3'4\") is measured between the center of the ceiling mount and the center of the (65cmx55cm / 25\"x21\") hitting area."
           }
         },
         "weight_g": {
-          "status": "present",
-          "value": 5897,
-          "rawText": "13 lbs",
-          "source": {
-            "url": "https://shopindoorgolf.com/products/protee-vx-launch-monitor",
-            "kind": "retailer",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Weight: 13 lbs"
-          }
+          "status": "missing",
+          "reason": "conflicting",
+          "note": "Official ProTee VX pages do not disclose bare unit weight; authorized retailers disagree (Rain or Shine Golf lists 18 lbs / 8,165 g while Shop Indoor Golf lists 20.7 lb / 9,389 g).",
+          "sources": [
+            {
+              "url": "https://rainorshinegolf.com/products/protee-vx-launch-monitor",
+              "kind": "retailer",
+              "checkedAt": "2026-12-19",
+              "excerpt": "Weight |\n18 lbs"
+            },
+            {
+              "url": "https://shopindoorgolf.com/products/protee-vx-launch-monitor",
+              "kind": "retailer",
+              "checkedAt": "2026-12-19",
+              "excerpt": "Weight | 20.7 lb |"
+            }
+          ]
         }
       },
       "retailerListings": [
@@ -7928,24 +8123,24 @@
       "availability": "current",
       "releaseYear": 2023,
       "predecessorSlug": "rapsodo-mlm1",
-      "msrpUsd": 549.99,
+      "msrpUsd": 699.99,
       "msrpSource": {
         "url": "https://rapsodo.com/products/mlm2pro-mobile-launch-monitor-golf-simulator",
         "kind": "official",
-        "checkedAt": "2026-12-07",
-        "excerpt": "MLM2PRO™ $549.99"
+        "checkedAt": "2026-12-19",
+        "excerpt": "$549.99 $699.99 SAVE $150.00"
       },
       "baseVendorAnnualUsd": 0,
-      "summaryFact": "Dual-camera + Doppler radar rear launch monitor measuring spin rate, spin axis, and club path with RPT balls; requires $199.99/yr Core membership for spin and GSPro/Awesome Golf.",
-      "lastVerifiedAt": "2026-12-07",
+      "summaryFact": "Dual-camera + Doppler radar rear launch monitor ($699.99 regular MSRP; $549.99 promo sale) measuring spin rate, spin axis, and club path with RPT balls; requires $199.99/yr Core membership for spin and GSPro/Awesome Golf.",
+      "lastVerifiedAt": "2026-12-19",
       "images": [
         {
-          "sha256": "4317bae6ff230735df5da0f786368aaddffade9d8eae66bd8e6231ba40c9c2c1",
-          "publicPath": "/catalog-images/4317bae6ff230735df5da0f786368aaddffade9d8eae66bd8e6231ba40c9c2c1.webp",
-          "width": 960,
-          "height": 960,
-          "alt": "Rapsodo MLM2PRO launch monitor, front view on a white background",
-          "sourceUrl": "https://golfhuts.com/products/rapsodo-mlm2pro-launch-monitor"
+          "sha256": "751876cdd169301bd8ccda09d7a0ceb5cdfb8397bc92b3426283c0ce5a34b87d",
+          "publicPath": "/catalog-images/751876cdd169301bd8ccda09d7a0ceb5cdfb8397bc92b3426283c0ce5a34b87d.webp",
+          "width": 314,
+          "height": 314,
+          "alt": "Rapsodo MLM2PRO launch monitor with tripod, RPT golf ball, tablet and phone display",
+          "sourceUrl": "https://rapsodo.com/products/mlm2pro-mobile-launch-monitor-golf-simulator"
         }
       ],
       "parameters": {
@@ -7961,9 +8156,15 @@
           }
         },
         "battery_hours": {
-          "status": "missing",
-          "reason": "not_disclosed",
-          "note": "Official Rapsodo MLM2PRO product page does not state battery runtime hours."
+          "status": "present",
+          "value": 4,
+          "rawText": "Approximately 4 hours per charge via USB-C (official Rapsodo FAQ does not disclose MLM2PRO battery hours; its 4-hour entry applies to MLM1)",
+          "source": {
+            "url": "https://rainorshinegolf.com/products/rapsodo-mlm2pro-launch-monitor-simulator",
+            "kind": "retailer",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Battery Life | Approximately 4 hours · Charges via USB-C |"
+          }
         },
         "both_hands_seamless": {
           "status": "present",
@@ -8024,12 +8225,12 @@
         "measures_putting": {
           "status": "present",
           "value": false,
-          "rawText": "Tracked putting requires newer MLM2XPRO hardware",
+          "rawText": "Auto Putt is always on for MLM2PRO; tracked putting requires MLM2XPRO hardware",
           "source": {
-            "url": "https://rapsodo.com/pages/rapsodo-golf-memberships",
+            "url": "https://rapsodo.com/pages/frequently-asked-golf-questions-faq",
             "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Tracked Putting requires MLM2XPRO hardware"
+            "checkedAt": "2026-12-19",
+            "excerpt": "Putting is available only with the MLM2XPRO."
           }
         },
         "min_ceiling_height_mm": {
@@ -8038,9 +8239,15 @@
           "note": "Official Rapsodo MLM2PRO page does not publish a minimum ceiling height."
         },
         "min_room_depth_mm": {
-          "status": "missing",
-          "reason": "not_disclosed",
-          "note": "Rapsodo specifies 8 ft ball-to-net plus 6.5–8.5 ft behind ball ('a little more than 14 total feet' net-to-unit) without impact-screen rear-wall buffer (~15.5 ft / 4724 mm total room depth with a 12 in screen buffer)."
+          "status": "present",
+          "value": 4420,
+          "rawText": "14.5 ft baseline (6.5 ft behind ball + 8 ft ball to net; FAQ says \"a little more than 14 total feet\")",
+          "source": {
+            "url": "https://rapsodo.com/pages/frequently-asked-golf-questions-faq",
+            "kind": "official",
+            "checkedAt": "2026-12-19",
+            "excerpt": "A little more than 14 total feet is needed. First, 8 feet is needed from ball to the net. Then, the MLM2PRO™ requires another 6.5-8.5 feet behind the ball."
+          }
         },
         "min_room_width_mm": {
           "status": "missing",
@@ -8151,7 +8358,7 @@
         "weight_g": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Official Rapsodo MLM2PRO product page does not state device weight."
+          "note": "Official Rapsodo MLM2PRO product page and FAQ do not state bare unit weight; third-party retailer listings conflate packaged kit weight."
         }
       },
       "retailerListings": [
@@ -8193,7 +8400,7 @@
       },
       "baseVendorAnnualUsd": 0,
       "summaryFact": "Rear-set Doppler radar + dual cameras need 7.5 ft behind the ball and 8 ft to the net; Free lists 11 metrics, while Core is $199.99/year for 15 metrics, 30,000+ courses, putting and third-party access. The official FAQ classifies Ball Speed, Launch Angle, Launch Direction, Club Speed, Attack Angle, Club Path, and RPT-dependent Spin Rate and Spin Axis as measured; Smash Factor, Carry, Total Distance, Apex, Descent Angle, and Side Carry as calculated. The 15-item feature list also includes Shot Type, which the FAQ does not classify.",
-      "lastVerifiedAt": "2026-12-08",
+      "lastVerifiedAt": "2026-12-19",
       "images": [
         {
           "sha256": "d14b5eb0931f84891e36229b3920db895e2d70ff8d084e188d6db25e3e9d3132",
@@ -8228,9 +8435,15 @@
           }
         },
         "both_hands_seamless": {
-          "status": "missing",
-          "reason": "not_disclosed",
-          "note": "The official FAQ documents a left-handed setup using the same 7.5 ft placement and a Left Handed setting, but does not state that golfers can alternate handedness without moving the unit."
+          "status": "present",
+          "value": true,
+          "rawText": "Unit stays centered 7.5 ft behind the ball for left- and right-handed play; toggle Handedness in Player Settings for swing camera view",
+          "source": {
+            "url": "https://rapsodo.com/pages/frequently-asked-golf-questions-faq",
+            "kind": "official",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Place the device the same way, 7.5 feet behind the ball. Set Handedness to Left Handed under Settings → Player Settings. The device uses this setting for its swing camera view."
+          }
         },
         "club_path": {
           "status": "present",
@@ -8247,7 +8460,7 @@
         "face_angle": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "The official FAQ lists measured and calculated metrics but does not mention Face Angle or state that it is unsupported."
+          "note": "Official Rapsodo Golf FAQ lists 14 MLM2XPRO metrics ending with Attack Angle and Club Path and does not disclose face angle."
         },
         "hitting_zone_length_mm": {
           "status": "present",
@@ -8677,8 +8890,8 @@
         "excerpt": "Sale price $695.00\nRegular price $1,995.00"
       },
       "baseVendorAnnualUsd": 0,
-      "summaryFact": "Original-generation photometric-camera unit with a 2\" x 2\" hitting zone and a 4-hour battery. Official regular price/MSRP is $1,995; the official store currently lists a $695 sale price. Optional Essential Membership is $99.99/year for app and practice features, with a 14-day trial; base vendor annual fee is $0.",
-      "lastVerifiedAt": "2026-12-08",
+      "summaryFact": "Original-generation photometric-camera unit with a 2\" x 2\" hitting zone (battery life conflicts across official pages: 4 hours on the product page vs. 5 hours continuous use in official technical specs). Official regular price/MSRP is $1,995; the official store currently lists a $695 sale price. Optional Essential Membership is $99.99/year for app and practice features, with a 14-day trial; base vendor annual fee is $0.",
+      "lastVerifiedAt": "2026-12-19",
       "images": [
         {
           "sha256": "14059323f162e5fab571fa75fd65ab803fadd3271ca0eb295a9648d616a38de9",
@@ -8696,15 +8909,23 @@
           "note": "Official room guidance gives overall room dimensions and net clearance but no minimum ball-to-screen distance."
         },
         "battery_hours": {
-          "status": "present",
-          "value": 4,
-          "rawText": "Re-chargeable Lithium-Polymer (4 hours)",
-          "source": {
-            "url": "https://www.skytrakgolf.com/products/skytrak-launch-monitor",
-            "kind": "official",
-            "checkedAt": "2026-12-08",
-            "excerpt": "Re-chargeable Lithium-Polymer (4 hours)"
-          }
+          "status": "missing",
+          "reason": "conflicting",
+          "note": "Official SkyTrak product page lists 4 hours of battery life, while the official Original SkyTrak Technical Specifications knowledge-base article lists 5 hours of continuous use.",
+          "sources": [
+            {
+              "url": "https://www.skytrakgolf.com/products/skytrak-launch-monitor",
+              "kind": "official",
+              "checkedAt": "2026-12-08",
+              "excerpt": "Re-chargeable Lithium-Polymer (4 hours)"
+            },
+            {
+              "url": "https://resources.skytrakgolf.com/skytrak-technical-specifications",
+              "kind": "official",
+              "checkedAt": "2026-12-19",
+              "excerpt": "Rechargeable Lithium Ion Battery (5 Hours continuous use)"
+            }
+          ]
         },
         "both_hands_seamless": {
           "status": "missing",
@@ -8805,7 +9026,7 @@
         "placement": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Official use guidance says the unit sits on or level with the hitting surface and the ball is placed on its laser dot, but does not state a side-floor placement relative to the ball."
+          "note": "Official original SkyTrak pages say the unit sits on or level with the hitting surface and the ball is placed on its laser dot, without stating side-floor placement. Rain or Shine Golf's SkyTrak collection tags the brand line as 'Portable - Side of Ball' but does not list the original SkyTrak SKU separately."
         },
         "requires_club_stickers": {
           "status": "missing",
@@ -8874,9 +9095,15 @@
           "note": "Official use guidance varies the ball position around the laser dot by club but gives no minimum distance from the monitor unit to the ball."
         },
         "weight_g": {
-          "status": "missing",
-          "reason": "not_disclosed",
-          "note": "The official product specifications disclose dimensions but no standalone unit weight; the linked quick-start PDF is password-protected."
+          "status": "present",
+          "value": 771,
+          "rawText": "1.7Lbs",
+          "source": {
+            "url": "https://resources.skytrakgolf.com/skytrak-technical-specifications",
+            "kind": "official",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Weight:\n1.7Lbs"
+          }
         }
       },
       "retailerListings": [
@@ -9460,7 +9687,7 @@
       },
       "baseVendorAnnualUsd": 0,
       "summaryFact": "Budget indoor-only dual-camera side-floor launch monitor requiring minimal room depth and $0 annual vendor subscription for GSPro and Awesome Golf.",
-      "lastVerifiedAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-19",
       "images": [
         {
           "sha256": "5dd8a816be7f1b53a72bd7c08909ab23fb2c77f2ae16f85cc78af5b0732e1688",
@@ -9524,14 +9751,26 @@
           }
         },
         "hitting_zone_length_mm": {
-          "status": "missing",
-          "reason": "not_disclosed",
-          "note": "Hitting zone dimension rendered only in image chart on Square Golf HE page."
+          "status": "present",
+          "value": 150,
+          "rawText": "15 cm x 15 cm (5.9 in x 5.9 in) ball hitting zone",
+          "source": {
+            "url": "https://cdn.shopify.com/s/files/1/0712/1436/6933/files/SQGHE100A_B6_ENG_v1.0.pdf?v=1784525816",
+            "kind": "manual",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Type Area for ball hitting Center Front-42cm, Right-23cm Dimension 15cm x 15cm"
+          }
         },
         "hitting_zone_width_mm": {
-          "status": "missing",
-          "reason": "not_disclosed",
-          "note": "Hitting zone dimension rendered only in image chart on Square Golf HE page."
+          "status": "present",
+          "value": 150,
+          "rawText": "15 cm x 15 cm (5.9 in x 5.9 in) ball hitting zone",
+          "source": {
+            "url": "https://cdn.shopify.com/s/files/1/0712/1436/6933/files/SQGHE100A_B6_ENG_v1.0.pdf?v=1784525816",
+            "kind": "manual",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Type Area for ball hitting Center Front-42cm, Right-23cm Dimension 15cm x 15cm"
+          }
         },
         "indoor_outdoor": {
           "status": "present",
@@ -9641,12 +9880,12 @@
         "supports_offset_calibration": {
           "status": "present",
           "value": true,
-          "rawText": "Supports target alignment in simulator software",
+          "rawText": "Target line reset via alignment stick up to +/-5 degrees relative to default front cover line",
           "source": {
-            "url": "https://squaregolf.com/pages/software",
-            "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Compatible with GSPro, E6 CONNECT, Awesome Golf, and Square Golf software."
+            "url": "https://cdn.shopify.com/s/files/1/0712/1436/6933/files/SQGHE100A_B6_ENG_v1.0.pdf?v=1784525816",
+            "kind": "manual",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Direction pointed by the alignment stick, up to +/-5° relative to the default target line"
           }
         },
         "tracking_tech": {
@@ -9663,7 +9902,7 @@
         "unit_to_ball_min_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Exact unit-to-ball lateral offset is presented in image graphic without plain-text specification."
+          "note": "Official SQGHE100A manual gives 2D hitting-zone center at Front 42 cm / Right 23 cm (15 cm x 15 cm zone) rather than a single minimum distance."
         },
         "weight_g": {
           "status": "missing",
@@ -9710,7 +9949,7 @@
       },
       "baseVendorAnnualUsd": 0,
       "summaryFact": "Four-camera indoor/outdoor side-floor upgrade over Square Golf HE supporting unmarked golf balls, built-in display, and $0 mandatory annual software fee.",
-      "lastVerifiedAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-19",
       "images": [
         {
           "sha256": "46bb74a0d5d801f219e3b2bb577d8f856fe7ac379b7271a00e10de2bb221e9ad",
@@ -9730,12 +9969,12 @@
         "battery_hours": {
           "status": "present",
           "value": 6,
-          "rawText": "6 hours per charge",
+          "rawText": "6 hours on a single charge (official product page; official manual specifies 5 to 7 hours on a full charge)",
           "source": {
             "url": "https://squaregolf.com/pages/launch-monitors-oe",
             "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "6 hours per charge"
+            "checkedAt": "2026-12-19",
+            "excerpt": "Available for 6 hours on a single charge."
           }
         },
         "both_hands_seamless": {
@@ -9764,24 +10003,36 @@
         "face_angle": {
           "status": "present",
           "value": true,
-          "rawText": "Measured club face delivery with 4-camera optics",
-          "method": "measured",
+          "rawText": "Estimated (not directly measured) per official OMNI manual; Club Path and Attack Angle are measured (O), while Face Angle and Dynamic Loft are marked Estimation (shaft sticker required)",
+          "method": "calculated",
           "source": {
-            "url": "https://squaregolf.com/pages/launch-monitors-oe",
-            "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "four high-speed cameras; club data and impact location analysis"
+            "url": "https://cdn.shopify.com/s/files/1/0712/1436/6933/files/UserManual_SquareGolfOMNI_V100_ENG_260510.pdf?v=1784528440",
+            "kind": "manual",
+            "checkedAt": "2026-12-19",
+            "excerpt": "O  -20.0 ~ 20.0 YES NO\nO  -20.0 ~ 20.0 YES NO\nEstimation  - YES NO\nEstimation  - YES NO\nO 0 ~ 140 YES YES\nO  -40.0 ~ 40.0 YES YES\nClub\nPath Angle (°)\nAttack Angle (°)\nFace Angle (°)\nDynamic Loft (°)\nImpact Point (mm)\nClub Speed (mph)"
           }
         },
         "hitting_zone_length_mm": {
-          "status": "missing",
-          "reason": "not_disclosed",
-          "note": "Square Golf OE hitting zone dimensions are not stated in plain text."
+          "status": "present",
+          "value": 250,
+          "rawText": "25 cm (10 in) deep Ready Zone",
+          "source": {
+            "url": "https://cdn.shopify.com/s/files/1/0712/1436/6933/files/UserManual_SquareGolfOMNI_V100_ENG_260510.pdf?v=1784528440",
+            "kind": "manual",
+            "checkedAt": "2026-12-19",
+            "excerpt": "The zone measures 25 cm (10 inches) in both width and depth."
+          }
         },
         "hitting_zone_width_mm": {
-          "status": "missing",
-          "reason": "not_disclosed",
-          "note": "Square Golf OE hitting zone dimensions are not stated in plain text."
+          "status": "present",
+          "value": 250,
+          "rawText": "25 cm (10 in) wide Ready Zone",
+          "source": {
+            "url": "https://cdn.shopify.com/s/files/1/0712/1436/6933/files/UserManual_SquareGolfOMNI_V100_ENG_260510.pdf?v=1784528440",
+            "kind": "manual",
+            "checkedAt": "2026-12-19",
+            "excerpt": "The zone measures 25 cm (10 inches) in both width and depth."
+          }
         },
         "indoor_outdoor": {
           "status": "present",
@@ -9833,13 +10084,13 @@
         },
         "requires_club_stickers": {
           "status": "present",
-          "value": false,
-          "rawText": "Optional club markers for expanded impact location analysis",
+          "value": true,
+          "rawText": "Ball data needs no stickers; shaft and face club stickers required to measure club data (official manual)",
           "source": {
-            "url": "https://squaregolf.com/pages/launch-monitors-oe",
-            "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "optional club markers"
+            "url": "https://cdn.shopify.com/s/files/1/0712/1436/6933/files/UserManual_SquareGolfOMNI_V100_ENG_260510.pdf?v=1784528440",
+            "kind": "manual",
+            "checkedAt": "2026-12-19",
+            "excerpt": "However, to measure club data, two types of dedicated club stickers must be attached to the club."
           }
         },
         "requires_marked_balls": {
@@ -9891,12 +10142,12 @@
         "supports_offset_calibration": {
           "status": "present",
           "value": true,
-          "rawText": "Supports target alignment in GSPro, E6, and Awesome Golf",
+          "rawText": "Alignment stick recalibration up to +/-5 degrees relative to default target line",
           "source": {
-            "url": "https://squaregolf.com/pages/software",
-            "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Compatible with GSPro, E6 CONNECT, Awesome Golf, and Creative Golf."
+            "url": "https://cdn.shopify.com/s/files/1/0712/1436/6933/files/UserManual_SquareGolfOMNI_V100_ENG_260510.pdf?v=1784528440",
+            "kind": "manual",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Up to +/-5"
           }
         },
         "tracking_tech": {
@@ -9913,7 +10164,7 @@
         "unit_to_ball_min_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Square Golf OE placement chart is published as an image graphic only."
+          "note": "Official OMNI manual states Ready Zone begins 5 cm (2 in) to the side and 35 cm (14 in) in front of the launch monitor rather than a single minimum distance."
         },
         "weight_g": {
           "status": "missing",
@@ -10694,14 +10945,14 @@
       "predecessorSlug": null,
       "msrpUsd": 25995,
       "msrpSource": {
-        "url": "https://www.trackman.com/golf/launch-monitors/trackman-4",
-        "kind": "official",
-        "checkedAt": "2026-12-07",
-        "excerpt": "Starting at USD 25,995 (Note: Trackman iO comparison structured data lists Starting at USD 25,495)"
+        "url": "https://shopindoorgolf.com/products/trackman-4-launch-monitor",
+        "kind": "retailer",
+        "checkedAt": "2026-12-19",
+        "excerpt": "$25,995.00 USD"
       },
       "baseVendorAnnualUsd": 0,
-      "summaryFact": "Dual-radar + high-speed optics PGA Tour standard launch monitor requiring at least 16 ft (4.7 m) Trackman-to-net indoor depth; indoor spin axis is calculated from club delivery.",
-      "lastVerifiedAt": "2026-12-07",
+      "summaryFact": "Dual-radar + high-speed optics PGA Tour standard launch monitor requiring at least 16 ft (4.7 m) Trackman-to-net indoor depth; indoor spin axis is calculated from club delivery. (Authorized retailers list $25,995 USD; Shop Indoor Golf body copy also references $25,495.)",
+      "lastVerifiedAt": "2026-12-19",
       "images": [
         {
           "sha256": "6c1794601dab3083daab6d54462f6cbfa8e001f8140cf36b7cc7e41176c84d14",
@@ -10715,8 +10966,28 @@
       "parameters": {
         "ball_to_screen_min_mm": {
           "status": "missing",
-          "reason": "not_disclosed",
-          "note": "Official Trackman 4 tech specs specify combined 'Trackman to net: Min. 4.7m (16ft)' total length without splitting ball-to-screen vs unit-to-ball minimums."
+          "reason": "conflicting",
+          "note": "Generic Trackman simulator page states 8 ft 2 in (2.5 m) minimum screen-to-ball distance, Trackman 4 tech-specs lists Min. 4.7m (16ft) total Trackman-to-net without a separate ball-to-screen split, and Shop Indoor Golf states 10 ft minimum (12 ft recommended) from hitting area to screen.",
+          "sources": [
+            {
+              "url": "https://www.trackman.com/golf/simulator",
+              "kind": "official",
+              "checkedAt": "2026-12-19",
+              "excerpt": "Minimum space required is 8 ft 2 in (2.5m) from screen to ball."
+            },
+            {
+              "url": "https://www.trackman.com/golf/launch-monitors/tech-specs",
+              "kind": "official",
+              "checkedAt": "2026-12-19",
+              "excerpt": "Indoor Length Setup\nTrackman to net\nMin. 4.7m (16ft)"
+            },
+            {
+              "url": "https://shopindoorgolf.com/products/trackman-4-launch-monitor",
+              "kind": "retailer",
+              "checkedAt": "2026-12-19",
+              "excerpt": "Trackman recommends 12 feet between the hitting area and the impact screen, with 10 feet as the minimum."
+            }
+          ]
         },
         "battery_hours": {
           "status": "present",
@@ -10765,14 +11036,26 @@
           }
         },
         "hitting_zone_length_mm": {
-          "status": "missing",
-          "reason": "not_disclosed",
-          "note": "Official Trackman 4 tech specs do not publish hitting box width/length dimensions."
+          "status": "present",
+          "value": 1524,
+          "rawText": "5 ft deep hitting zone",
+          "source": {
+            "url": "https://shopindoorgolf.com/products/trackman-4-launch-monitor",
+            "kind": "retailer",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Hitting zone | 5' deep by 11.8\" wide"
+          }
         },
         "hitting_zone_width_mm": {
-          "status": "missing",
-          "reason": "not_disclosed",
-          "note": "Official Trackman 4 tech specs do not publish hitting box width/length dimensions."
+          "status": "present",
+          "value": 300,
+          "rawText": "11.8 in wide hitting zone",
+          "source": {
+            "url": "https://shopindoorgolf.com/products/trackman-4-launch-monitor",
+            "kind": "retailer",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Hitting zone | 5' deep by 11.8\" wide"
+          }
         },
         "indoor_outdoor": {
           "status": "present",
@@ -10797,25 +11080,51 @@
           }
         },
         "min_ceiling_height_mm": {
-          "status": "missing",
-          "reason": "not_disclosed",
-          "note": "Official Trackman 4 tech specs do not state a minimum ceiling height."
-        },
-        "min_room_depth_mm": {
           "status": "present",
-          "value": 5182,
-          "rawText": "17 ft minimum impact-screen room depth (16 ft Trackman-to-screen + 1 ft rear wall buffer)",
+          "value": 3048,
+          "rawText": "10 ft 0 in recommended swing clearance (Trackman classifies 15 x 10 x 18 ft as best-experience recommendation rather than a hard sensor minimum; most golfers need 9-10 ft)",
           "source": {
             "url": "https://shopindoorgolf.com/products/trackman-4-launch-monitor",
             "kind": "retailer",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Minimum Room Depth: 17' (16' Trackman to screen minimum plus 1' impact screen rear wall buffer)"
+            "checkedAt": "2026-12-19",
+            "excerpt": "Minimum ceiling height | 10' 0\" |"
           }
         },
-        "min_room_width_mm": {
+        "min_room_depth_mm": {
           "status": "missing",
-          "reason": "not_disclosed",
-          "note": "Official Trackman 4 tech specs specify 16 ft Trackman-to-net length without publishing a minimum room width."
+          "reason": "conflicting",
+          "note": "Official Trackman 4 tech-specs lists Min. 4.7m (16ft) Trackman-to-net excluding rear-wall buffer; Trackman simulator guide recommends 18 ft deep for best experience; Shop Indoor Golf lists 19' 0\" minimum room depth in its spec table and 18 ft deep in its prose.",
+          "sources": [
+            {
+              "url": "https://www.trackman.com/golf/launch-monitors/tech-specs",
+              "kind": "official",
+              "checkedAt": "2026-12-19",
+              "excerpt": "Indoor Length Setup\nTrackman to net\nMin. 4.7m (16ft)"
+            },
+            {
+              "url": "https://www.trackman.com/golf/simulator",
+              "kind": "official",
+              "checkedAt": "2026-12-19",
+              "excerpt": "For the best experience we recommend at least 15 ft wide, 10 ft high and 18 ft deep."
+            },
+            {
+              "url": "https://shopindoorgolf.com/products/trackman-4-launch-monitor",
+              "kind": "retailer",
+              "checkedAt": "2026-12-19",
+              "excerpt": "Minimum room depth | 19' 0\" |"
+            }
+          ]
+        },
+        "min_room_width_mm": {
+          "status": "present",
+          "value": 4572,
+          "rawText": "15 ft 0 in recommended swing clearance (Trackman classifies 15 x 10 x 18 ft as best-experience recommendation rather than a hard sensor minimum)",
+          "source": {
+            "url": "https://shopindoorgolf.com/products/trackman-4-launch-monitor",
+            "kind": "retailer",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Minimum room width | 15' 0\" |"
+          }
         },
         "placement": {
           "status": "present",
@@ -10916,9 +11225,15 @@
           }
         },
         "unit_to_ball_min_mm": {
-          "status": "missing",
-          "reason": "not_disclosed",
-          "note": "Official Trackman 4 tech specs specify combined 'Trackman to net: Min. 4.7m (16ft)' total length without splitting unit-to-ball vs ball-to-screen minimums."
+          "status": "present",
+          "value": 1829,
+          "rawText": "6 ft (1.8 m) minimum behind ball (optimal 7 ft / 2.1 m; max 9 ft 6 in / 2.9 m)",
+          "source": {
+            "url": "https://shopindoorgolf.com/products/trackman-4-launch-monitor",
+            "kind": "retailer",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Where it sits | Behind Golfer — Optimal: 7ft (2.1m); Minimum: 6ft (1.8m); Maximum: 9ft 6in (2.9m) from ball to Trackman |"
+          }
         },
         "weight_g": {
           "status": "present",
@@ -10971,7 +11286,7 @@
       },
       "baseVendorAnnualUsd": 0,
       "summaryFact": "Purpose-built indoor ceiling unit combining 24 GHz OERT radar, 4,600 fps camera, and IR lighting for directly measured 3D spin with zero markers ($13,995 Home base tier tracks Club Speed + ball data; Home Complete/Commercial unlocks Club Path & Face Angle).",
-      "lastVerifiedAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-19",
       "images": [
         {
           "sha256": "b7885c02a540b1d912e4c50694b7d488337045e302c1de75e77fb5fc07b363d5",
@@ -10984,15 +11299,17 @@
       ],
       "parameters": {
         "ball_to_screen_min_mm": {
-          "status": "present",
-          "value": 2438,
-          "rawText": "8 ft practical screen clearance",
-          "source": {
-            "url": "https://shopindoorgolf.com/products/trackman-io-launch-monitor",
-            "kind": "retailer",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Typical ball-to-screen distance: 8 to 11 feet."
-          }
+          "status": "missing",
+          "reason": "not_applicable",
+          "note": "Official Trackman iO page states there are no minimum distance requirements in front of or behind the ball.",
+          "sources": [
+            {
+              "url": "https://www.trackman.com/golf/launch-monitors/trackman-io",
+              "kind": "official",
+              "checkedAt": "2026-12-19",
+              "excerpt": "All you need is enough room to swing a club — there are no minimum distance requirements in front of or behind the ball."
+            }
+          ]
         },
         "battery_hours": {
           "status": "missing",
@@ -11036,24 +11353,24 @@
         },
         "hitting_zone_length_mm": {
           "status": "present",
-          "value": 508,
-          "rawText": "~20 in deep hitting area",
+          "value": 406,
+          "rawText": "16 in deep (24\" x 16\")",
           "source": {
             "url": "https://shopindoorgolf.com/products/trackman-io-launch-monitor",
             "kind": "retailer",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Generous ~30\" x 20\" hitting zone."
+            "checkedAt": "2026-12-19",
+            "excerpt": "Hitting zone | 24\" x 16\""
           }
         },
         "hitting_zone_width_mm": {
           "status": "present",
-          "value": 762,
-          "rawText": "~30 in wide hitting area",
+          "value": 610,
+          "rawText": "24 in wide (24\" x 16\")",
           "source": {
             "url": "https://shopindoorgolf.com/products/trackman-io-launch-monitor",
             "kind": "retailer",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Generous ~30\" x 20\" hitting zone."
+            "checkedAt": "2026-12-19",
+            "excerpt": "Hitting zone | 24\" x 16\""
           }
         },
         "indoor_outdoor": {
@@ -11079,25 +11396,55 @@
           }
         },
         "min_ceiling_height_mm": {
-          "status": "present",
-          "value": 2896,
-          "rawText": "9 ft 6 in recommended mounting ceiling height",
-          "source": {
-            "url": "https://shopindoorgolf.com/products/trackman-io-launch-monitor",
-            "kind": "retailer",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Recommended mounting height: 9'6\" to 10'6\" above hitting surface."
-          }
+          "status": "missing",
+          "reason": "conflicting",
+          "note": "Official Trackman iO tech-specs states no minimum space requirements beyond swing clearance (generic simulator FAQ notes most users need 9-10 ft); authorized retailers specify 9 ft 4 in to 10 ft (Shop Indoor Golf; its spec table also contains an apparent typo 0' 9\") and 9.5 to 10 ft (Rain or Shine Golf).",
+          "sources": [
+            {
+              "url": "https://www.trackman.com/golf/launch-monitors/tech-specs",
+              "kind": "official",
+              "checkedAt": "2026-12-19",
+              "excerpt": "No minimum space requirements — all you need is enough room to swing a golf club"
+            },
+            {
+              "url": "https://rainorshinegolf.com/products/trackman-io-launch-monitor",
+              "kind": "retailer",
+              "checkedAt": "2026-12-19",
+              "excerpt": "9.5 to 10 ft ceiling height at mounting position"
+            },
+            {
+              "url": "https://shopindoorgolf.com/products/trackman-io-launch-monitor",
+              "kind": "retailer",
+              "checkedAt": "2026-12-19",
+              "excerpt": "The unit mounts to a ceiling between 9 feet 4 inches and 10 feet high, positioned approximately 3 feet 3 inches to 3 feet 5 inches ahead of the tee."
+            }
+          ]
         },
         "min_room_depth_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Trackman iO official page states 'No minimum distance requirements in front of or behind the ball' rather than a numeric minimum room depth."
+          "note": "Official Trackman iO tech-specs states there are no minimum space requirements beyond room to swing a club; generic Trackman simulator guide recommends 15 x 10 x 18 ft and Shop Indoor Golf lists 14 x 18 ft as a recommended room size.",
+          "sources": [
+            {
+              "url": "https://www.trackman.com/golf/launch-monitors/tech-specs",
+              "kind": "official",
+              "checkedAt": "2026-12-19",
+              "excerpt": "No minimum space requirements — all you need is enough room to swing a golf club"
+            }
+          ]
         },
         "min_room_width_mm": {
           "status": "missing",
           "reason": "not_disclosed",
-          "note": "Official Trackman iO page states 'No minimum space requirements — all you need is enough room to swing a golf club' without giving a numeric width minimum (the '10 feet in width' quote on that page refers specifically to the dual-unit Trackman iO DUO)."
+          "note": "Official Trackman iO tech-specs states there are no minimum space requirements beyond room to swing a club; Trackman iO DUO allows RH/LH bays as narrow as 10 ft, generic Trackman simulator guide recommends 15 ft wide, and Shop Indoor Golf lists 14 ft wide.",
+          "sources": [
+            {
+              "url": "https://www.trackman.com/golf/launch-monitors/tech-specs",
+              "kind": "official",
+              "checkedAt": "2026-12-19",
+              "excerpt": "No minimum space requirements — all you need is enough room to swing a golf club"
+            }
+          ]
         },
         "placement": {
           "status": "present",
@@ -16390,17 +16737,17 @@
       "predecessorSlug": null,
       "msrpUsd": 349.99,
       "msrpSource": {
-        "url": "https://insights.awesome-golf.com/docs/reference/licenses/pricing",
+        "url": "https://www.awesome-golf.com/en/docs/reference/licenses/pricing",
         "kind": "official",
-        "checkedAt": "2026-12-07",
-        "excerpt": "Annual $159.99/year; Lifetime Membership $349.99 ($14.99/month)"
+        "checkedAt": "2026-12-19",
+        "excerpt": "US (USD) | $14.99/month | $159.99/year | $349.99 |"
       },
       "baseVendorAnnualUsd": 0,
       "softwareBillingMode": "hybrid",
       "softwareAnnualUsd": 159.99,
       "softwareLifetimeUsd": 349.99,
-      "summaryFact": "Family-friendly cross-platform simulator and range suite running smoothly on iPads, iPhones, Android, and integrated-GPU PCs; available as $159.99/yr annual or $349.99 lifetime buyout.",
-      "lastVerifiedAt": "2026-12-07",
+      "summaryFact": "Cross-platform simulator (Windows, macOS, iOS, iPadOS, Android, ChromeOS) with 13 courses, 13 game modes, and integrated-GPU support; US pricing is $14.99/mo, $159.99/yr, or $349.99 lifetime (14-day free trial) for Bushnell, FlightScope, Foresight, Garmin, ProTee, Rapsodo, Square Golf, and Uneekor.",
+      "lastVerifiedAt": "2026-12-19",
       "images": [
         {
           "sha256": "7df41223cb70098b87769e8112105f632a8347ca0579f442800c32453ec2d91f",
@@ -16414,60 +16761,144 @@
       "parameters": {
         "course_count": {
           "status": "present",
-          "value": 18,
-          "rawText": "18+ virtual & real-inspired courses plus arcade shootouts and bag mapping",
+          "value": 13,
+          "rawText": "13 Virtual Golf courses (7 full 18-hole and 6 nine-hole) plus 13 total game modes including Range, Challenges, and Shootouts",
           "source": {
-            "url": "https://www.awesome-golf.com/",
+            "url": "https://www.awesome-golf.com/en",
             "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Virtual golf courses, range practice, shootouts, coaching metrics, and family challenges."
+            "checkedAt": "2026-12-19",
+            "excerpt": "What can I play? 13 game modes, from range practice and challenges to arcade-style shootouts, and 13 Virtual Golf courses, among them championship courses licensed from real clubs."
           }
         },
         "min_gpu_tier": {
           "status": "present",
           "value": "none",
-          "rawText": "Runs natively on iPad, iPhone, Android, or integrated-GPU PCs with no dedicated gaming GPU required",
+          "rawText": "Integrated graphics (Windows 10+ with 11th-gen Intel Core i5 or better, 4 GB RAM, 4 GB free storage); no dedicated gaming GPU required",
           "source": {
-            "url": "https://insights.awesome-golf.com/docs/reference/licenses/pricing",
+            "url": "https://www.awesome-golf.com/en/docs/reference/devices/list",
             "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Lightweight mobile and PC engine — no dedicated high-wattage gaming GPU required."
+            "checkedAt": "2026-12-19",
+            "excerpt": "Processor: 11th-generation Intel Core i5 CPU or better, or a comparable AMD or ARM processor Memory: 4 GB Graphics: Integrated graphics Storage: 4 GB free"
           }
         },
         "supported_platforms": {
           "status": "present",
           "value": [
             "windows",
+            "macos",
             "ios",
             "ipados",
             "android"
           ],
-          "rawText": "iOS, iPadOS, Android, ChromeOS, and Windows PC",
+          "rawText": "Windows 10+, Apple Silicon macOS 11+, iOS/iPadOS 13+, Android 8+, and ChromeOS (Chromebooks from 2019+)",
           "source": {
-            "url": "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+            "url": "https://www.awesome-golf.com/en/docs/reference/devices/list",
             "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Available across iOS, iPadOS, Android, and Windows PC."
+            "checkedAt": "2026-12-19",
+            "excerpt": "Apple iOS / iPadOS 13 or later Apple macOS 11 or later (with Apple Silicon) Windows 10 or later Processor: 11th-generation Intel Core i5 CPU or better, or a comparable AMD or ARM processor Memory: 4 GB Graphics: Integrated graphics Storage: 4 GB free Android 8 or later"
           }
         },
         "supports_offset_aim": {
           "status": "present",
-          "value": false,
-          "rawText": "Renders straight down sensor target line without dedicated horizontal projector crosshair offset",
+          "value": true,
+          "rawText": "Built-in Projector Alignment with separate draggable right- and left-handed horizontal target lines on all platforms",
           "source": {
-            "url": "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+            "url": "https://www.awesome-golf.com/en/docs/guides/how-to-configure-projector-settings",
             "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Align launch monitor directly along desired target line."
+            "checkedAt": "2026-12-19",
+            "excerpt": "The two lines displayed, one for right-handed players and the other for left-handed players, can be dragged horizontally to move the simulator's target line for each handedness preference."
           }
         }
       },
       "retailerListings": [
         {
           "retailerId": "official",
-          "url": "https://www.awesome-golf.com/",
+          "url": "https://www.awesome-golf.com/en",
           "label": "Awesome Golf Official",
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "slug": "creative-golf-advanced",
+      "category": "software",
+      "brandSlug": "creative-golf",
+      "brandName": "Creative Golf",
+      "modelName": "Creative Golf Advanced",
+      "availability": "current",
+      "releaseYear": null,
+      "predecessorSlug": null,
+      "msrpUsd": 500,
+      "msrpSource": {
+        "url": "https://creativegolf.com/e-shop/",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Annual Subscription 200.00 $ 150.00 $ / year Excl. VAT One-Time Purchase 500.00 $ 400.00 $ Excl. VAT"
+      },
+      "baseVendorAnnualUsd": 0,
+      "softwareBillingMode": "hybrid",
+      "softwareAnnualUsd": 200,
+      "softwareLifetimeUsd": 500,
+      "summaryFact": "Windows-only golf simulation software (formerly branded Creative Golf 3D) with 200+ LIDAR-based real courses, practice modes, and online tournaments; regular USD store pricing (\"currency\":\"USD\", regular_net: 500 / 200 Excl. VAT) is $500 one-time or $200/yr, distinct from promotional sale prices ($400 one-time / $150/yr). Foresight users purchase via Foresight Sports; SkyTrak new licenses discontinued 10/2025.",
+      "lastVerifiedAt": "2026-12-19",
+      "images": [
+        {
+          "sha256": "238de832321bbbcd6d7366de0dbed7b5a8706fe509645f8ce3aedf860afe1770",
+          "publicPath": "/catalog-images/238de832321bbbcd6d7366de0dbed7b5a8706fe509645f8ce3aedf860afe1770.webp",
+          "width": 960,
+          "height": 540,
+          "alt": "Creative Golf Advanced 3D golf course simulation screenshot",
+          "sourceUrl": "https://creativegolf.com/wp-content/uploads/2025/09/Adamstal.jpg"
+        }
+      ],
+      "parameters": {
+        "course_count": {
+          "status": "present",
+          "value": 200,
+          "rawText": "More than 200 real golf courses",
+          "source": {
+            "url": "https://creativegolf.com/creative-golf/",
+            "kind": "official",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Creative Golf Advanced includes more than 200 real golf courses from all over the world."
+          }
+        },
+        "min_gpu_tier": {
+          "status": "present",
+          "value": "Dedicated 4GB VRAM (minimum) / 8GB VRAM (ideal)",
+          "rawText": "Dedicated 4GB VRAM (minimum), 8GB VRAM (ideal); quad-core 2.5GHz CPU and 16GB RAM minimum (32GB ideal)",
+          "source": {
+            "url": "https://creativegolf.com/creative-golf/",
+            "kind": "official",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Graphic card Dedicated 4GB VRAM (minimum) 8GB VRAM (ideal)"
+          }
+        },
+        "supported_platforms": {
+          "status": "present",
+          "value": [
+            "windows"
+          ],
+          "rawText": "Windows 8, 10, 11 (64bit); macOS not natively supported",
+          "source": {
+            "url": "https://creativegolf.com/creative-golf/",
+            "kind": "official",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Operating system Windows 8, 10, 11 (64bit)"
+          }
+        },
+        "supports_offset_aim": {
+          "status": "missing",
+          "reason": "not_disclosed",
+          "note": "Official Creative Golf Advanced product page and Install Manual (ver. 3.2.005) do not disclose an in-game offset aiming feature."
+        }
+      },
+      "retailerListings": [
+        {
+          "retailerId": "official",
+          "url": "https://creativegolf.com/e-shop/",
+          "label": "Creative Golf Official E-Shop",
+          "checkedAt": "2026-12-19"
         }
       ]
     },
@@ -16771,6 +17202,94 @@
       ]
     },
     {
+      "slug": "foresight-premier",
+      "category": "software",
+      "brandSlug": "foresight-sports",
+      "brandName": "Foresight Sports",
+      "modelName": "Foresight Premier",
+      "availability": "current",
+      "releaseYear": null,
+      "predecessorSlug": "foresight-fsx-play",
+      "msrpUsd": 295,
+      "msrpSource": {
+        "url": "https://plus.foresightsports.com/",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "No. Course Pass ($295/yr) and Course Pass Pro ($595/yr) can be added to a Silver membership."
+      },
+      "baseVendorAnnualUsd": 0,
+      "softwareBillingMode": "annual",
+      "softwareAnnualUsd": 295,
+      "summaryFact": "Foresight Sports' current PC 4K simulation suite replacing FSX Play/FSX 2020; requires Foresight+ Silver ($199/yr) or Gold ($599/yr) plus Course Pass ($295/yr for 35 courses) or Course Pass Pro ($595/yr for all 111 courses), totaling $494/yr minimum for course play.",
+      "lastVerifiedAt": "2026-12-19",
+      "images": [
+        {
+          "sha256": "4ab7c45e5dd3c66ca115006c7ff4c263186cae3e12ecf743b7acfd60f0cc9032",
+          "publicPath": "/catalog-images/4ab7c45e5dd3c66ca115006c7ff4c263186cae3e12ecf743b7acfd60f0cc9032.webp",
+          "width": 960,
+          "height": 540,
+          "alt": "Foresight Premier 4K parkland golf course simulation screenshot",
+          "sourceUrl": "https://premier.foresightsports.com/"
+        }
+      ],
+      "parameters": {
+        "course_count": {
+          "status": "present",
+          "value": 35,
+          "rawText": "35 courses with Course Pass ($295/yr); 111 courses with Course Pass Pro ($595/yr)",
+          "source": {
+            "url": "https://premier.foresightsports.com/",
+            "kind": "official",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Course Pass includes 35 courses, while Course Pass Pro unlocks the full library, all 111 courses."
+          }
+        },
+        "min_gpu_tier": {
+          "status": "present",
+          "value": "NVIDIA RTX 3060 Ti / RTX 4060 Ti / AMD RX 6600 XT (8 GB VRAM)",
+          "rawText": "Minimum (1080p Low): RTX 3060-Ti / 4060-Ti / RX 6600 XT 8 GB VRAM; Recommended (1080p Max / 4K Medium): RTX 4070 / 3080 12GB / RX 7800 XT 12 GB VRAM; Ultra (4K High): RTX 4080 / RX 7900 XTX 16 GB VRAM",
+          "source": {
+            "url": "https://premier.foresightsports.com/",
+            "kind": "official",
+            "checkedAt": "2026-12-19",
+            "excerpt": "RTX 3060-Ti / 4060-Ti / RX 6600 XT · 8 GB VRAM"
+          }
+        },
+        "supported_platforms": {
+          "status": "present",
+          "value": [
+            "windows"
+          ],
+          "rawText": "Windows 10 / 11 64-bit PC",
+          "source": {
+            "url": "https://premier.foresightsports.com/",
+            "kind": "official",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Windows 10 / 11 64-bit"
+          }
+        },
+        "supports_offset_aim": {
+          "status": "missing",
+          "reason": "not_disclosed",
+          "note": "Official Foresight Premier product and Foresight+ membership pages do not explicitly document in-game horizontal offset aiming settings."
+        }
+      },
+      "retailerListings": [
+        {
+          "retailerId": "official",
+          "url": "https://premier.foresightsports.com/",
+          "label": "Foresight Sports Official (Premier)",
+          "checkedAt": "2026-12-19"
+        },
+        {
+          "retailerId": "official",
+          "url": "https://plus.foresightsports.com/",
+          "label": "Foresight+ Membership Pricing",
+          "checkedAt": "2026-12-19"
+        }
+      ]
+    },
+    {
       "slug": "garmin-home-tee-hero",
       "category": "software",
       "brandSlug": "garmin",
@@ -16937,6 +17456,97 @@
       ]
     },
     {
+      "slug": "skytrak-course-play",
+      "category": "software",
+      "brandSlug": "skytrak",
+      "brandName": "SkyTrak",
+      "modelName": "SkyTrak Course Play",
+      "availability": "current",
+      "releaseYear": null,
+      "predecessorSlug": null,
+      "msrpUsd": 299.99,
+      "msrpSource": {
+        "url": "https://www.skytrakgolf.com/pages/membership",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "CORE: FORESIGHT $299.99 per year"
+      },
+      "baseVendorAnnualUsd": 0,
+      "softwareBillingMode": "annual",
+      "softwareAnnualUsd": 299.99,
+      "summaryFact": "First-party golf course simulation suite for SkyTrak launch monitors; sold via annual memberships: Core Foresight ($299.99/yr, 54 courses), Core Trackman ($349.99/yr, 58 courses), or Elite ($599.99/yr, 100+ courses across both packs); Essential ($99.99/yr) includes 1 course.",
+      "lastVerifiedAt": "2026-12-19",
+      "images": [
+        {
+          "sha256": "359117c2280c150ce2ebc73d9d59dac3fdd4ccf08487e0ddfe15e314fcbe75f4",
+          "publicPath": "/catalog-images/359117c2280c150ce2ebc73d9d59dac3fdd4ccf08487e0ddfe15e314fcbe75f4.webp",
+          "width": 960,
+          "height": 960,
+          "alt": "SkyTrak Course Play Bear Dance golf course simulation screenshot",
+          "sourceUrl": "https://www.skytrakgolf.com/pages/membership"
+        }
+      ],
+      "parameters": {
+        "course_count": {
+          "status": "present",
+          "value": 54,
+          "rawText": "54 courses in Core: Foresight ($299.99/yr); 58 courses in Core: Trackman ($349.99/yr); 100+ total courses in Elite ($599.99/yr); 1 course in Essential ($99.99/yr)",
+          "source": {
+            "url": "https://www.skytrakgolf.com/pages/membership",
+            "kind": "official",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Course Play: Access to Foresight Course Library (50+ Total Courses) ✓ 54 Courses (Pebble, Muirfield, Kingsbarns & more)"
+          }
+        },
+        "min_gpu_tier": {
+          "status": "present",
+          "value": "NVIDIA GTX 1650 / AMD Radeon RX 580",
+          "rawText": "PC minimum: Nvidia GTX 1650 / AMD Radeon 580, Intel i3 10100F / AMD Ryzen 2600, 8 GB RAM, 128 GB SSD",
+          "source": {
+            "url": "https://www.skytrakgolf.com/pages/membership",
+            "kind": "official",
+            "checkedAt": "2026-12-19",
+            "excerpt": "Nvidia GTX 1650/AMD Radeon 580"
+          }
+        },
+        "supported_platforms": {
+          "status": "present",
+          "value": [
+            "windows",
+            "macos",
+            "ios",
+            "android"
+          ],
+          "rawText": "Windows 10 (64-bit)+, macOS 13 Ventura+ (M1+), iOS (M1+), Android (12GB RAM, 2020+ model)",
+          "source": {
+            "url": "https://www.skytrakgolf.com/pages/membership",
+            "kind": "official",
+            "checkedAt": "2026-12-19",
+            "excerpt": "PC: Windows 10 (64-bit) or newer 8 GB RAM Intel i3 10100F/AMD Ryzen 2600 Nvidia GTX 1650/AMD Radeon 580 128GB SSD macOS: M1 chip or newer macOS 13 Ventura or newer iOS: M1 chip or newer Android: 12GB RAM 64GB Storage 2020 model or newer"
+          }
+        },
+        "supports_offset_aim": {
+          "status": "missing",
+          "reason": "not_disclosed",
+          "note": "Official SkyTrak Membership and Course Play pages do not explicitly disclose in-game horizontal offset aiming support."
+        }
+      },
+      "retailerListings": [
+        {
+          "retailerId": "official",
+          "url": "https://www.skytrakgolf.com/pages/course-play",
+          "label": "SkyTrak Course Play Official",
+          "checkedAt": "2026-12-19"
+        },
+        {
+          "retailerId": "official",
+          "url": "https://www.skytrakgolf.com/pages/membership",
+          "label": "SkyTrak Membership Plans",
+          "checkedAt": "2026-12-19"
+        }
+      ]
+    },
+    {
       "slug": "trackman-virtual-golf",
       "category": "software",
       "brandSlug": "trackman",
@@ -17044,7 +17654,7 @@
       "softwareBillingMode": "annual",
       "softwareAnnualUsd": 199,
       "summaryFact": "GAMEDAY is US$199 per year standalone or included with the US$599/year Ultimate membership; Uneekor states that two displays are required.",
-      "lastVerifiedAt": "2026-12-08",
+      "lastVerifiedAt": "2026-12-19",
       "images": [
         {
           "sha256": "aa3655cf97f0c9e010cc37c3dec9a48cc009b719ce23d6d9caaa0267a6c84a1b",
@@ -17057,15 +17667,23 @@
       ],
       "parameters": {
         "course_count": {
-          "status": "present",
-          "value": 50,
-          "rawText": "Currently, we offer more than 50+ courses within GAMEDAY, which can be viewed here .",
-          "source": {
-            "url": "https://uneekor.com/en-us/discover/software-and-memberships",
-            "kind": "official",
-            "checkedAt": "2026-12-08",
-            "excerpt": "Currently, we offer more than 50+ courses within GAMEDAY, which can be viewed here ."
-          }
+          "status": "missing",
+          "reason": "conflicting",
+          "note": "Official Uneekor pages disagree: the dedicated GAMEDAY product page states 40 courses, while the Software & Memberships FAQ states more than 50+ courses.",
+          "sources": [
+            {
+              "url": "https://uneekor.com/en-us/discover/software-and-memberships/gameday",
+              "kind": "official",
+              "checkedAt": "2026-12-19",
+              "excerpt": "GAMEDAY has 40 courses, with new ones added regularly. Browse every course ."
+            },
+            {
+              "url": "https://uneekor.com/en-us/discover/software-and-memberships",
+              "kind": "official",
+              "checkedAt": "2026-12-08",
+              "excerpt": "Currently, we offer more than 50+ courses within GAMEDAY, which can be viewed here ."
+            }
+          ]
         },
         "min_gpu_tier": {
           "status": "present",
@@ -17119,14 +17737,14 @@
       "msrpSource": {
         "url": "https://uneekor.com/en-us/discover/software-and-memberships",
         "kind": "official",
-        "checkedAt": "2026-12-07",
-        "excerpt": "Champion $399 / yr (includes Refine+ 20 courses, AI Trainer, Third-party software connector)"
+        "checkedAt": "2026-12-19",
+        "excerpt": "Champion\nUnlock AI Trainer technology and more, elevating your game like a true champion.\n$399\nPer year, billed annually.\nEverything in Pro, plus:\nAI Trainer\nRefine+ (20 courses)"
       },
       "baseVendorAnnualUsd": 0,
       "softwareBillingMode": "annual",
       "softwareAnnualUsd": 399,
       "summaryFact": "Uneekor's native Windows simulator course suite bundled in the $399/yr Champion membership (20 courses + practice modes + third-party connector included).",
-      "lastVerifiedAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-19",
       "images": [
         {
           "sha256": "bcef0020d52145ff00de221832089d0ed73c4332a078c09d07a75cb9cf62ed27",
@@ -17141,23 +17759,23 @@
         "course_count": {
           "status": "present",
           "value": 20,
-          "rawText": "20 courses in Refine+ (5 courses in base Refine / 50+ in Ultimate GameDay)",
+          "rawText": "REFINE includes 5 courses and REFINE+ includes 20, with the same practice modes in one app.",
           "source": {
-            "url": "https://uneekor.com/en-us/discover/software-and-memberships",
+            "url": "https://uneekor.com/en-us/discover/software-and-memberships/refine",
             "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Pro ($199/yr): Refine (5 courses); Champion ($399/yr): Refine+ (20 courses)"
+            "checkedAt": "2026-12-19",
+            "excerpt": "REFINE includes 5 courses and REFINE+ includes 20, with the same practice modes in one app."
           }
         },
         "min_gpu_tier": {
           "status": "present",
-          "value": "NVIDIA RTX 3060 (RTX 4070 Ti for AI Trainer)",
-          "rawText": "Dedicated NVIDIA RTX 3060+ (RTX 4070 Ti recommended for AI Trainer / GameDay)",
+          "value": "NVIDIA RTX 3060 Ti (8 GB VRAM min; RTX 4070 Ti rec for AI Trainer)",
+          "rawText": "Minimum: NVIDIA RTX 3060 Ti or equivalent with 8 GB GPU memory; Recommended for 4K and third-party software: NVIDIA RTX 4070 Ti or higher.",
           "source": {
             "url": "https://uneekor.com/en-us/discover/software-and-memberships",
             "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Recommended PC: Intel Core i7 12th Gen, 32 GB RAM, NVIDIA RTX 3060 / 4070 Ti."
+            "checkedAt": "2026-12-19",
+            "excerpt": "Minimum requirements are an Intel Core Ultra 5, Intel Core i5 (12th Gen or later), or AMD Ryzen 5 (5000 Series or later), 32 GB RAM, NVIDIA RTX 3060 Ti or equivalent with 8 GB GPU memory, Windows 10 Home/Pro (64-bit) Version 22H2 or later, a dedicated Ethernet port, and 25 Mbps+ internet."
           }
         },
         "supported_platforms": {
@@ -17165,24 +17783,18 @@
           "value": [
             "windows"
           ],
-          "rawText": "Windows 10/11 64-bit PC (supports 16:9 1920x1080 and 4:3 1024x768)",
+          "rawText": "Windows PC (supports 1920x1080 16:9 or 1024x768 4:3 at 100% scaling)",
           "source": {
             "url": "https://uneekor.com/en-us/discover/software-and-memberships",
             "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "REFINE / REFINE+ supports 1920x1080 (16:9) or 1024x768 (4:3) on Windows 10/11 64-bit."
+            "checkedAt": "2026-12-19",
+            "excerpt": "REFINE / REFINE+ supports 1920×1080 (16:9) or 1024×768 (4:3) at 100% scaling."
           }
         },
         "supports_offset_aim": {
-          "status": "present",
-          "value": true,
-          "rawText": "Supports Uneekor calibration offset aiming on 16:9 and 4:3 screens",
-          "source": {
-            "url": "https://uneekor.com/en-us/discover/software-and-memberships",
-            "kind": "official",
-            "checkedAt": "2026-12-07",
-            "excerpt": "Calibration aligns hitting zone to screen centerline."
-          }
+          "status": "missing",
+          "reason": "not_disclosed",
+          "note": "The reviewed official Uneekor Software & Memberships and REFINE/REFINE+ pages do not disclose an off-center aiming or calibration-offset feature."
         }
       },
       "retailerListings": [
@@ -17275,12 +17887,27 @@
   "softwareCompatibility": [
     {
       "launchMonitorSlug": "blue-tees-rainmaker",
+      "softwareSlug": "awesome-golf",
+      "supportLevel": "unsupported",
+      "requiredVendorTierName": null,
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Awesome Golf's official launch monitor directory lists every supported consumer model brand by brand (Bushnell, FlightScope, Foresight Sports, Garmin, Par Breaker, ProTee, Rapsodo, Square Golf, and Uneekor) and does not include Blue Tees Golf or Rainmaker.",
+      "source": {
+        "url": "https://www.awesome-golf.com/en/launch-monitors",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Every model Awesome Golf connects to, brand by brand. Pick yours to see how it works with Awesome Golf Simulator."
+      }
+    },
+    {
+      "launchMonitorSlug": "blue-tees-rainmaker",
       "softwareSlug": "e6-connect",
       "supportLevel": "native",
       "requiredVendorTierName": null,
       "requiredVendorAnnualUsd": 0,
       "oneTimeUnlockUsd": 0,
-      "note": "E6 connects directly over Bluetooth; its compatible software license is separate.",
+      "note": "E6 connects directly over Bluetooth; its compatible software license is separate. Note that the archived PDF manual states E6 connection will be announced at a later date.",
       "source": {
         "url": "https://blueteesgolf.com/products/rainmaker",
         "kind": "official",
@@ -17350,6 +17977,21 @@
     },
     {
       "launchMonitorSlug": "bushnell-launch-pro",
+      "softwareSlug": "foresight-premier",
+      "supportLevel": "native",
+      "requiredVendorTierName": "Foresight+ Silver",
+      "requiredVendorAnnualUsd": 199,
+      "oneTimeUnlockUsd": 0,
+      "note": "Requires Foresight+ Silver ($199/yr) or Gold ($599/yr) membership in addition to Course Pass ($295/yr, 35 courses) or Course Pass Pro ($595/yr, 111 courses). Device compatibility verified on https://premier.foresightsports.com/ (Falcon, GC2, GC3, GCQuad, LaunchPro, LPi, QuadMAX).",
+      "source": {
+        "url": "https://plus.foresightsports.com/",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Silver $199/yr"
+      }
+    },
+    {
+      "launchMonitorSlug": "bushnell-launch-pro",
       "softwareSlug": "gspro",
       "supportLevel": "official_bridge",
       "requiredVendorTierName": "Foresight+ Gold",
@@ -17365,6 +18007,21 @@
     },
     {
       "launchMonitorSlug": "bushnell-launch-pro-i",
+      "softwareSlug": "awesome-golf",
+      "supportLevel": "official_bridge",
+      "requiredVendorTierName": "Foresight+ Gold",
+      "requiredVendorAnnualUsd": 599,
+      "oneTimeUnlockUsd": 0,
+      "note": "Awesome Golf confirms Bushnell Launch Pro Indoor (LPi) connects via Wi-Fi, Wi-Fi Direct, USB-C, or Ethernet and requires an active Foresight+ Gold subscription ($599/yr per https://plus.foresightsports.com/: \"Gold $599 /yr ... 3rd party integrations\"), purchased separately from the Awesome Golf Simulator license.",
+      "source": {
+        "url": "https://www.awesome-golf.com/en/docs/guides/how-to-connect-bushnell-lpi",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Bushnell Launch Monitors require an active Foresight Plus/FSX Gold Subscription for the Launch Monitor to connect and be used with Awesome Golf Simulator, or for the Launch Monitor to be Unlocked."
+      }
+    },
+    {
+      "launchMonitorSlug": "bushnell-launch-pro-i",
       "softwareSlug": "foresight-fsx-play",
       "supportLevel": "native",
       "requiredVendorTierName": null,
@@ -17376,6 +18033,21 @@
         "kind": "manual",
         "checkedAt": "2026-12-08",
         "excerpt": "Wireless Network (WiFi) Direct Internet Connection (Firmware Update/Device Validation), FSX, FSX PRO iPAD, FSX PRO STUDIO (PC), Performance Fitting App, Foresight Fairgrounds, FSX PLAY"
+      }
+    },
+    {
+      "launchMonitorSlug": "bushnell-launch-pro-i",
+      "softwareSlug": "foresight-premier",
+      "supportLevel": "native",
+      "requiredVendorTierName": "Foresight+ Silver",
+      "requiredVendorAnnualUsd": 199,
+      "oneTimeUnlockUsd": 0,
+      "note": "Requires Foresight+ Silver ($199/yr) or Gold ($599/yr) membership in addition to Course Pass ($295/yr, 35 courses) or Course Pass Pro ($595/yr, 111 courses). Device compatibility verified on https://premier.foresightsports.com/ (Falcon, GC2, GC3, GCQuad, LaunchPro, LPi, QuadMAX).",
+      "source": {
+        "url": "https://plus.foresightsports.com/",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Silver $199/yr"
       }
     },
     {
@@ -17406,6 +18078,21 @@
         "kind": "official",
         "checkedAt": "2026-12-07",
         "excerpt": "Launch Monitor Subscriptions & Add-Ons required for Awesome Golf"
+      }
+    },
+    {
+      "launchMonitorSlug": "flightscope-mevo-gen2",
+      "softwareSlug": "creative-golf-advanced",
+      "supportLevel": "native",
+      "requiredVendorTierName": null,
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Built directly into Creative Golf Advanced with no external interface program required; supports Wi-Fi Direct, Wi-Fi Streamlined, or USB.",
+      "source": {
+        "url": "https://creativegolf.com/devices/",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "XI, XI+, XI TOUR, X2, X2 ELITE, RANGE, X3, MEVO+, GEN2"
       }
     },
     {
@@ -17466,6 +18153,21 @@
         "kind": "official",
         "checkedAt": "2026-12-07",
         "excerpt": "Launch Monitor Subscriptions & Add-Ons required for Awesome Golf"
+      }
+    },
+    {
+      "launchMonitorSlug": "flightscope-mevo-plus",
+      "softwareSlug": "creative-golf-advanced",
+      "supportLevel": "native",
+      "requiredVendorTierName": null,
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Built directly into Creative Golf Advanced with no external interface program required; supports Wi-Fi Direct and Wi-Fi Streamlined (no USB).",
+      "source": {
+        "url": "https://www.creativegolf3d.com/setups/manual/Creative%20Golf%20Advanced%20Install%20Manual.pdf",
+        "kind": "manual",
+        "checkedAt": "2026-12-19",
+        "excerpt": "No software interface is required. Communication between Creative Golf/Golfisimo and Flightscope is built directly into the program."
       }
     },
     {
@@ -17560,6 +18262,21 @@
     },
     {
       "launchMonitorSlug": "foresight-falcon",
+      "softwareSlug": "foresight-premier",
+      "supportLevel": "native",
+      "requiredVendorTierName": "Foresight+ Silver",
+      "requiredVendorAnnualUsd": 199,
+      "oneTimeUnlockUsd": 0,
+      "note": "Requires Foresight+ Silver ($199/yr) or Gold ($599/yr) membership in addition to Course Pass ($295/yr, 35 courses) or Course Pass Pro ($595/yr, 111 courses). Device compatibility verified on https://premier.foresightsports.com/ (Falcon, GC2, GC3, GCQuad, LaunchPro, LPi, QuadMAX).",
+      "source": {
+        "url": "https://plus.foresightsports.com/",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Silver $199/yr"
+      }
+    },
+    {
+      "launchMonitorSlug": "foresight-falcon",
       "softwareSlug": "gspro",
       "supportLevel": "official_bridge",
       "requiredVendorTierName": "Foresight+ Gold",
@@ -17571,6 +18288,51 @@
         "kind": "official",
         "checkedAt": "2026-12-07",
         "excerpt": "Bushnell Launch Pro: All users must have a GOLD level subscription; GC3, GCQuad: FSX 2020/FSX Play or Foresight+ Gold"
+      }
+    },
+    {
+      "launchMonitorSlug": "foresight-gc2",
+      "softwareSlug": "awesome-golf",
+      "supportLevel": "official_bridge",
+      "requiredVendorTierName": "Foresight+ Gold",
+      "requiredVendorAnnualUsd": 599,
+      "oneTimeUnlockUsd": 0,
+      "note": "Only the 2026 GC2 is supported over USB-C or Ethernet (the original 2011-2019 GC2 is not supported). Requires an active Foresight+ Gold subscription ($599/yr per https://www.foresightsports.com/products/gc2: \"Gold ($599 a year) adds swing video capture, multiple profiles, club comparison and third-party software such as GSPro.\"), separate from the Awesome Golf Simulator license (https://www.awesome-golf.com/en/docs/concepts/understanding-foresight-sports-plus-requirement: \"Foresight Sports and Bushnell Launch Monitors require an active Foresight Plus/FSX Gold subscription to connect to third-party apps, including Awesome Golf Simulator.\").",
+      "source": {
+        "url": "https://www.awesome-golf.com/en/docs/guides/how-to-connect-foresight-sports-gc2-2026",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Link your Foresight Sports GC2 (2026) to Awesome Golf Simulator with a USB-C or Ethernet cable. Only the 2026 model is supported, not the original GC2."
+      }
+    },
+    {
+      "launchMonitorSlug": "foresight-gc2",
+      "softwareSlug": "creative-golf-advanced",
+      "supportLevel": "native",
+      "requiredVendorTierName": "Foresight FSX 2018/2020 license (legacy prerequisite; price unverified)",
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Communication is embedded directly, but requires login with an FSX Live account holding an FSX 2018/2020 or later license (price not disclosed in Creative Golf manual). Software must be purchased via Foresight Sports.",
+      "source": {
+        "url": "https://www.creativegolf3d.com/setups/manual/Creative%20Golf%20Advanced%20Install%20Manual.pdf",
+        "kind": "manual",
+        "checkedAt": "2026-12-19",
+        "excerpt": "In order to use the Creative Golf program and associated products (Course Library, Golfisimo), you must have purchased an FSX 2018/2020 or later license from Foresight Sport Company"
+      }
+    },
+    {
+      "launchMonitorSlug": "foresight-gc2",
+      "softwareSlug": "foresight-premier",
+      "supportLevel": "native",
+      "requiredVendorTierName": "Foresight+ Silver",
+      "requiredVendorAnnualUsd": 199,
+      "oneTimeUnlockUsd": 0,
+      "note": "Requires Foresight+ Silver ($199/yr) or Gold ($599/yr) membership in addition to Course Pass ($295/yr, 35 courses) or Course Pass Pro ($595/yr, 111 courses). Device compatibility verified on https://premier.foresightsports.com/ (Falcon, GC2, GC3, GCQuad, LaunchPro, LPi, QuadMAX).",
+      "source": {
+        "url": "https://plus.foresightsports.com/",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Silver $199/yr"
       }
     },
     {
@@ -17605,6 +18367,21 @@
     },
     {
       "launchMonitorSlug": "foresight-gc3",
+      "softwareSlug": "creative-golf-advanced",
+      "supportLevel": "native",
+      "requiredVendorTierName": "Foresight FSX 2018/2020 license (legacy prerequisite; price unverified)",
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "GC3 is explicitly listed in the Creative Golf manual (p.3 & p.46). Requires login with an FSX Live account holding an FSX 2018/2020 or later license (price unverified). Software must be purchased via Foresight Sports.",
+      "source": {
+        "url": "https://www.creativegolf3d.com/setups/manual/Creative%20Golf%20Advanced%20Install%20Manual.pdf",
+        "kind": "manual",
+        "checkedAt": "2026-12-19",
+        "excerpt": "In order to use the Creative Golf program and associated products (Course Library, Golfisimo), you must have purchased an FSX 2018/2020 or later license from Foresight Sport Company"
+      }
+    },
+    {
+      "launchMonitorSlug": "foresight-gc3",
       "softwareSlug": "e6-connect",
       "supportLevel": "official_bridge",
       "requiredVendorTierName": "Foresight+ Gold",
@@ -17635,6 +18412,21 @@
     },
     {
       "launchMonitorSlug": "foresight-gc3",
+      "softwareSlug": "foresight-premier",
+      "supportLevel": "native",
+      "requiredVendorTierName": "Foresight+ Silver",
+      "requiredVendorAnnualUsd": 199,
+      "oneTimeUnlockUsd": 0,
+      "note": "Requires Foresight+ Silver ($199/yr) or Gold ($599/yr) membership in addition to Course Pass ($295/yr, 35 courses) or Course Pass Pro ($595/yr, 111 courses). Device compatibility verified on https://premier.foresightsports.com/ (Falcon, GC2, GC3, GCQuad, LaunchPro, LPi, QuadMAX).",
+      "source": {
+        "url": "https://plus.foresightsports.com/",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Silver $199/yr"
+      }
+    },
+    {
+      "launchMonitorSlug": "foresight-gc3",
       "softwareSlug": "gspro",
       "supportLevel": "official_bridge",
       "requiredVendorTierName": "Foresight+ Gold",
@@ -17665,6 +18457,21 @@
     },
     {
       "launchMonitorSlug": "foresight-gcquad",
+      "softwareSlug": "creative-golf-advanced",
+      "supportLevel": "native",
+      "requiredVendorTierName": "Foresight FSX 2018/2020 license (legacy prerequisite; price unverified)",
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "GCQuad is explicitly listed in the Creative Golf manual (p.3 & p.46). Requires login with an FSX Live account holding an FSX 2018/2020 or later license (price unverified). Software must be purchased via Foresight Sports.",
+      "source": {
+        "url": "https://www.creativegolf3d.com/setups/manual/Creative%20Golf%20Advanced%20Install%20Manual.pdf",
+        "kind": "manual",
+        "checkedAt": "2026-12-19",
+        "excerpt": "In order to use the Creative Golf program and associated products (Course Library, Golfisimo), you must have purchased an FSX 2018/2020 or later license from Foresight Sport Company"
+      }
+    },
+    {
+      "launchMonitorSlug": "foresight-gcquad",
       "softwareSlug": "e6-connect",
       "supportLevel": "official_bridge",
       "requiredVendorTierName": "Foresight+ Gold",
@@ -17691,6 +18498,21 @@
         "kind": "official",
         "checkedAt": "2026-12-07",
         "excerpt": "FSX Play is exclusive to Foresight Sports and Bushnell Launch Pro hardware"
+      }
+    },
+    {
+      "launchMonitorSlug": "foresight-gcquad",
+      "softwareSlug": "foresight-premier",
+      "supportLevel": "native",
+      "requiredVendorTierName": "Foresight+ Silver",
+      "requiredVendorAnnualUsd": 199,
+      "oneTimeUnlockUsd": 0,
+      "note": "Requires Foresight+ Silver ($199/yr) or Gold ($599/yr) membership in addition to Course Pass ($295/yr, 35 courses) or Course Pass Pro ($595/yr, 111 courses). Device compatibility verified on https://premier.foresightsports.com/ (Falcon, GC2, GC3, GCQuad, LaunchPro, LPi, QuadMAX).",
+      "source": {
+        "url": "https://plus.foresightsports.com/",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Silver $199/yr"
       }
     },
     {
@@ -17751,6 +18573,21 @@
         "kind": "official",
         "checkedAt": "2026-12-07",
         "excerpt": "FSX Play is exclusive to Foresight Sports and Bushnell Launch Pro hardware"
+      }
+    },
+    {
+      "launchMonitorSlug": "foresight-quadmax",
+      "softwareSlug": "foresight-premier",
+      "supportLevel": "native",
+      "requiredVendorTierName": "Foresight+ Silver",
+      "requiredVendorAnnualUsd": 199,
+      "oneTimeUnlockUsd": 0,
+      "note": "Requires Foresight+ Silver ($199/yr) or Gold ($599/yr) membership in addition to Course Pass ($295/yr, 35 courses) or Course Pass Pro ($595/yr, 111 courses). Device compatibility verified on https://premier.foresightsports.com/ (Falcon, GC2, GC3, GCQuad, LaunchPro, LPi, QuadMAX).",
+      "source": {
+        "url": "https://plus.foresightsports.com/",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Silver $199/yr"
       }
     },
     {
@@ -17829,6 +18666,36 @@
       }
     },
     {
+      "launchMonitorSlug": "garmin-approach-g82",
+      "softwareSlug": "awesome-golf",
+      "supportLevel": "unsupported",
+      "requiredVendorTierName": null,
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Awesome Golf officially lists only 2 supported Garmin launch monitors (Approach R10 and Approach R50); Approach G82 is not supported.",
+      "source": {
+        "url": "https://www.awesome-golf.com/en/launch-monitors/garmin",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Yes. Awesome Golf supports 2 Garmin models on Windows, macOS, iOS, Android, or ChromeOS."
+      }
+    },
+    {
+      "launchMonitorSlug": "garmin-approach-g82",
+      "softwareSlug": "gspro",
+      "supportLevel": "unsupported",
+      "requiredVendorTierName": null,
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "GSPro officially lists only Garmin R10 and Garmin R50 under supported Garmin devices; Approach G82 is not listed and its 34-page owner's manual has no simulator integration.",
+      "source": {
+        "url": "https://gsprogolf.com/",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Full Swing KIT\nGarmin R10\nGarmin R50\nRapsodo MLM2Pro\nProTee VX"
+      }
+    },
+    {
       "launchMonitorSlug": "garmin-approach-r10",
       "softwareSlug": "awesome-golf",
       "supportLevel": "native",
@@ -17841,6 +18708,21 @@
         "kind": "official",
         "checkedAt": "2026-12-07",
         "excerpt": "Launch Monitor Subscriptions & Add-Ons required for Awesome Golf"
+      }
+    },
+    {
+      "launchMonitorSlug": "garmin-approach-r10",
+      "softwareSlug": "creative-golf-advanced",
+      "supportLevel": "native",
+      "requiredVendorTierName": null,
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Creative Golf Advanced 3.1 supports direct Bluetooth connection to PC without a mobile app; the legacy free Creative Golf Garmin Connecter app also remains available.",
+      "source": {
+        "url": "https://creativegolf.com/creative-golf/",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Connect your Garmin Approach R10 directly to Creative Golf via Bluetooth, without a mobile app. The existing connection method remains available."
       }
     },
     {
@@ -17935,6 +18817,21 @@
     },
     {
       "launchMonitorSlug": "garmin-approach-r50",
+      "softwareSlug": "creative-golf-advanced",
+      "supportLevel": "native",
+      "requiredVendorTierName": null,
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Connects directly via local Wi-Fi with no additional Connecter app and no paid Garmin Membership required.",
+      "source": {
+        "url": "https://www.creativegolf3d.com/setups/manual/Creative%20Golf%20Advanced%20Install%20Manual.pdf",
+        "kind": "manual",
+        "checkedAt": "2026-12-19",
+        "excerpt": "No paid membership in the Garmin club (Garmin Membership) is required for using Creative Golf/Golfisimo."
+      }
+    },
+    {
+      "launchMonitorSlug": "garmin-approach-r50",
       "softwareSlug": "e6-connect",
       "supportLevel": "native",
       "requiredVendorTierName": null,
@@ -18010,6 +18907,36 @@
     },
     {
       "launchMonitorSlug": "golfjoy-spica-3",
+      "softwareSlug": "awesome-golf",
+      "supportLevel": "unsupported",
+      "requiredVendorTierName": null,
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Awesome Golf's official launch monitor directory lists every supported consumer model brand by brand (Bushnell, FlightScope, Foresight Sports, Garmin, Par Breaker, ProTee, Rapsodo, Square Golf, and Uneekor) and does not include GOLFJOY or Spica 3.",
+      "source": {
+        "url": "https://www.awesome-golf.com/en/launch-monitors",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Every model Awesome Golf connects to, brand by brand. Pick yours to see how it works with Awesome Golf Simulator."
+      }
+    },
+    {
+      "launchMonitorSlug": "golfjoy-spica-3",
+      "softwareSlug": "creative-golf-advanced",
+      "supportLevel": "native",
+      "requiredVendorTierName": "GOLFJOY Professional or Diamond annual plan",
+      "requiredVendorAnnualUsd": 249,
+      "oneTimeUnlockUsd": 0,
+      "note": "Spica 3 lists Creative Golf 3D support directly on golfjoy.com/products/spica-3; GOLFJOY Windows PC course play requires a Professional ($249/yr) or Diamond ($799/yr) plan, purchased separately. Creative Golf devices page lists SPICA3.",
+      "source": {
+        "url": "https://golfjoy.com/products/spica-3",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Course play on a Windows PC needs a current GOLFJOY annual plan, Professional at $249 per year or Diamond at $799 per year, purchased separately. The app's continued terms after the included period are shown in the app. Spica 3 also connects to GSPro, E6 and Creative Golf 3D, and those programs are licensed separately by their publishers."
+      }
+    },
+    {
+      "launchMonitorSlug": "golfjoy-spica-3",
       "softwareSlug": "e6-connect",
       "supportLevel": "official_bridge",
       "requiredVendorTierName": "GOLFJOY Professional or Diamond annual plan",
@@ -18040,6 +18967,36 @@
     },
     {
       "launchMonitorSlug": "nvisage-n1",
+      "softwareSlug": "awesome-golf",
+      "supportLevel": "unsupported",
+      "requiredVendorTierName": null,
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Awesome Golf's official launch monitor directory lists every supported consumer model brand by brand (Bushnell, FlightScope, Foresight Sports, Garmin, Par Breaker, ProTee, Rapsodo, Square Golf, and Uneekor) and does not include NVISAGE or the N1.",
+      "source": {
+        "url": "https://www.awesome-golf.com/en/launch-monitors",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Every model Awesome Golf connects to, brand by brand. Pick yours to see how it works with Awesome Golf Simulator."
+      }
+    },
+    {
+      "launchMonitorSlug": "nvisage-n1",
+      "softwareSlug": "creative-golf-advanced",
+      "supportLevel": "official_bridge",
+      "requiredVendorTierName": null,
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Added in Creative Golf Advanced 3.1; Creative Golf lists NEO-E and N1 integration, and NVISAGE states third-party platforms connect via N-Bridge at no added connector cost.",
+      "source": {
+        "url": "https://nvisagetech.com/software/",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "NVISAGE launch monitors integrate seamlessly with leading third-party golf simulation platforms via N-Bridge — no extra connectors or added costs."
+      }
+    },
+    {
+      "launchMonitorSlug": "nvisage-n1",
       "softwareSlug": "e6-connect",
       "supportLevel": "official_bridge",
       "requiredVendorTierName": null,
@@ -18066,6 +19023,36 @@
         "kind": "official",
         "checkedAt": "2026-12-08",
         "excerpt": "NVISAGE launch monitors integrate seamlessly with leading third-party golf simulation platforms via N-Bridge — no extra connectors or added costs.\n\n![Image 4: GSPro](https://nvisagetech.com/gspro-logo-hires.png)"
+      }
+    },
+    {
+      "launchMonitorSlug": "nvisage-neo-e",
+      "softwareSlug": "awesome-golf",
+      "supportLevel": "unsupported",
+      "requiredVendorTierName": null,
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Awesome Golf's official launch monitor directory lists every supported consumer model brand by brand (Bushnell, FlightScope, Foresight Sports, Garmin, Par Breaker, ProTee, Rapsodo, Square Golf, and Uneekor) and does not include NVISAGE or the NEO-E.",
+      "source": {
+        "url": "https://www.awesome-golf.com/en/launch-monitors",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Every model Awesome Golf connects to, brand by brand. Pick yours to see how it works with Awesome Golf Simulator."
+      }
+    },
+    {
+      "launchMonitorSlug": "nvisage-neo-e",
+      "softwareSlug": "creative-golf-advanced",
+      "supportLevel": "official_bridge",
+      "requiredVendorTierName": null,
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Added in Creative Golf Advanced 3.1; Creative Golf lists NEO-E and N1 integration, and NVISAGE states third-party platforms connect via N-Bridge at no added connector cost.",
+      "source": {
+        "url": "https://nvisagetech.com/software/",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "NVISAGE launch monitors integrate seamlessly with leading third-party golf simulation platforms via N-Bridge — no extra connectors or added costs."
       }
     },
     {
@@ -18101,16 +19088,31 @@
     {
       "launchMonitorSlug": "protee-vx",
       "softwareSlug": "awesome-golf",
-      "supportLevel": "unsupported",
-      "requiredVendorTierName": null,
+      "supportLevel": "official_bridge",
+      "requiredVendorTierName": "ProTee Labs (included free)",
       "requiredVendorAnnualUsd": 0,
       "oneTimeUnlockUsd": 0,
-      "note": "ProTee VX is not supported by Awesome Golf.",
+      "note": "Awesome Golf officially supports ProTee VX on Windows via the free ProTee Labs software (Settings -> Game Options -> Awesome Golf -> Connect). No ProTee subscription is required; separate Awesome Golf subscription applies.",
       "source": {
-        "url": "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "url": "https://www.awesome-golf.com/en/docs/guides/how-to-connect-protee-vx",
         "kind": "official",
-        "checkedAt": "2026-12-07",
-        "excerpt": "Awesome Golf Tested & Compatible Launch Monitors (27 models)"
+        "checkedAt": "2026-12-19",
+        "excerpt": "Connect your ProTee VX in the ProTee Labs software, then link it to Awesome Golf Simulator from Game Options. ProTee Labs is only available on Windows."
+      }
+    },
+    {
+      "launchMonitorSlug": "protee-vx",
+      "softwareSlug": "creative-golf-advanced",
+      "supportLevel": "official_bridge",
+      "requiredVendorTierName": "ProTee 3rd Party Software Connector (sold separately; official price not published)",
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Requires separate purchase of the ProTee 3rd Party Software Connector interface program; official USD price is not published on proteegroup.com or creativegolf.com (non-whitelisted third-party store links excluded). ProTee VX has no recurring software fees.",
+      "source": {
+        "url": "https://www.creativegolf3d.com/setups/manual/Creative%20Golf%20Advanced%20Install%20Manual.pdf",
+        "kind": "manual",
+        "checkedAt": "2026-12-19",
+        "excerpt": "For communication between the ProTee device and Creative Golf/Golfisimo , you need to purchase an interface program, the “ 3rd Party Software Connector ”."
       }
     },
     {
@@ -18250,6 +19252,21 @@
     },
     {
       "launchMonitorSlug": "rapsodo-mlm2pro",
+      "softwareSlug": "e6-golf-2026",
+      "supportLevel": "official_bridge",
+      "requiredVendorTierName": "Rapsodo Core Membership",
+      "requiredVendorAnnualUsd": 199.99,
+      "oneTimeUnlockUsd": 0,
+      "note": "Explicitly supported by TruGolf's E6 Golf 2026 setup guide, which requires 24-hour authentication via the Rapsodo MLM2PRO mobile app. Note: TruGolf's KB still refers to Core as \"Rapsodo Premium Membership\"; Rapsodo's archived memberships page (https://rapsodo.com/pages/rapsodo-golf-memberships) lists \"Core — $199.99/year:\" with \"3rd Party Software Access\" ($199.99/12 months).",
+      "source": {
+        "url": "https://trugolf.zohodesk.com/portal/en/kb/articles/rapsodo-mlm2pro-connect-to-e6-golf-2026",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "The MLM2PRO requires an authentication step through the Rapsodo MLM2PRO mobile app before it can connect to E6. This authentication must be completed every 24 hours."
+      }
+    },
+    {
+      "launchMonitorSlug": "rapsodo-mlm2pro",
       "softwareSlug": "foresight-fsx-play",
       "supportLevel": "unsupported",
       "requiredVendorTierName": null,
@@ -18285,12 +19302,12 @@
       "requiredVendorTierName": "Core",
       "requiredVendorAnnualUsd": 199.99,
       "oneTimeUnlockUsd": 0,
-      "note": "Rapsodo's app authenticates the partner connection with a License Code; partner apps require internet and a membership. Core is $199.99/year (official memberships page: https://rapsodo.com/pages/rapsodo-golf-memberships, excerpt: \"Core — $199.99/year:\").",
+      "note": "Requires active Rapsodo membership; official FAQ states: \"Core ($199.99 per year): family member profiles for up to two golfers, every golf metric (including spin and club data)\". Cross-checked with Awesome Golf (https://www.awesome-golf.com/en/launch-monitors/rapsodo/mlm2xpro): \"Yes. Awesome Golf supports the Rapsodo MLM2XPRO on Windows, macOS, iOS, Android, or ChromeOS. You'll need an active Rapsodo Premium subscription to connect it.\"",
       "source": {
-        "url": "https://rapsodo.com/products/mlm2xpro-golf-launch-monitor-simulator",
+        "url": "https://rapsodo.com/pages/frequently-asked-golf-questions-faq",
         "kind": "official",
-        "checkedAt": "2026-12-08",
-        "excerpt": "Yes - GSPRO, E6, Awesome Golf, The Stack and others are available to use with MLM2XPRO.\nTo use:\nConnect your device and align it.\nOn the Play tab, tap the partner under 3rd Party. The app shows a License Code you can copy, and authenticates your device with the partner."
+        "checkedAt": "2026-12-19",
+        "excerpt": "3rd Party: GSPro, E6 CONNECT, Awesome Golf and The Stack System. Practice is free. The other modes need a membership."
       }
     },
     {
@@ -18300,12 +19317,12 @@
       "requiredVendorTierName": "Core",
       "requiredVendorAnnualUsd": 199.99,
       "oneTimeUnlockUsd": 0,
-      "note": "Rapsodo's app authenticates the partner connection with a License Code; partner apps require internet and a membership. Core is $199.99/year (official memberships page: https://rapsodo.com/pages/rapsodo-golf-memberships, excerpt: \"Core — $199.99/year:\").",
+      "note": "Requires active Rapsodo membership; official FAQ states: \"Core ($199.99 per year): family member profiles for up to two golfers, every golf metric (including spin and club data)\" (https://rapsodo.com/pages/frequently-asked-golf-questions-faq). MLM2XPRO product page also states: \"After your 21-day trial membership, the Core membership renews at $199.99/year, billed annually (around $16.67/month).\"",
       "source": {
-        "url": "https://rapsodo.com/products/mlm2xpro-golf-launch-monitor-simulator",
+        "url": "https://rapsodo.com/pages/frequently-asked-golf-questions-faq",
         "kind": "official",
-        "checkedAt": "2026-12-08",
-        "excerpt": "Yes - GSPRO, E6, Awesome Golf, The Stack and others are available to use with MLM2XPRO.\nTo use:\nConnect your device and align it.\nOn the Play tab, tap the partner under 3rd Party. The app shows a License Code you can copy, and authenticates your device with the partner."
+        "checkedAt": "2026-12-19",
+        "excerpt": "3rd Party: GSPro, E6 CONNECT, Awesome Golf and The Stack System. Practice is free. The other modes need a membership."
       }
     },
     {
@@ -18315,12 +19332,102 @@
       "requiredVendorTierName": "Core",
       "requiredVendorAnnualUsd": 199.99,
       "oneTimeUnlockUsd": 0,
-      "note": "Rapsodo's app authenticates the partner connection with a License Code; partner apps require internet and a membership. Core is $199.99/year (official memberships page: https://rapsodo.com/pages/rapsodo-golf-memberships, excerpt: \"Core — $199.99/year:\").",
+      "note": "Requires active Rapsodo membership; official FAQ states: \"Core ($199.99 per year): family member profiles for up to two golfers, every golf metric (including spin and club data)\" (https://rapsodo.com/pages/frequently-asked-golf-questions-faq). MLM2XPRO product page also states: \"After your 21-day trial membership, the Core membership renews at $199.99/year, billed annually (around $16.67/month).\"",
       "source": {
-        "url": "https://rapsodo.com/products/mlm2xpro-golf-launch-monitor-simulator",
+        "url": "https://rapsodo.com/pages/frequently-asked-golf-questions-faq",
         "kind": "official",
-        "checkedAt": "2026-12-08",
-        "excerpt": "Yes - GSPRO, E6, Awesome Golf, The Stack and others are available to use with MLM2XPRO.\nTo use:\nConnect your device and align it.\nOn the Play tab, tap the partner under 3rd Party. The app shows a License Code you can copy, and authenticates your device with the partner."
+        "checkedAt": "2026-12-19",
+        "excerpt": "3rd Party: GSPro, E6 CONNECT, Awesome Golf and The Stack System. Practice is free. The other modes need a membership."
+      }
+    },
+    {
+      "launchMonitorSlug": "shotscope-lm1",
+      "softwareSlug": "awesome-golf",
+      "supportLevel": "unsupported",
+      "requiredVendorTierName": null,
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Awesome Golf's official launch monitor directory lists every supported consumer model brand by brand (Bushnell, FlightScope, Foresight Sports, Garmin, Par Breaker, ProTee, Rapsodo, Square Golf, and Uneekor) and does not include Shot Scope or the LM1.",
+      "source": {
+        "url": "https://www.awesome-golf.com/en/launch-monitors",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Every model Awesome Golf connects to, brand by brand. Pick yours to see how it works with Awesome Golf Simulator."
+      }
+    },
+    {
+      "launchMonitorSlug": "skytrak-launch-monitor",
+      "softwareSlug": "awesome-golf",
+      "supportLevel": "unsupported",
+      "requiredVendorTierName": null,
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Awesome Golf explicitly lists the original SKYTRAK and SKYTRAK+ (Plus) under Incompatible Launch Monitors.",
+      "source": {
+        "url": "https://www.awesome-golf.com/en/docs/reference/launch-monitors/compatibility",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "SkyTrak Launch Monitors, including the SKYTRAK and SKYTRAK+ (Plus)."
+      }
+    },
+    {
+      "launchMonitorSlug": "skytrak-launch-monitor",
+      "softwareSlug": "creative-golf-advanced",
+      "supportLevel": "native",
+      "requiredVendorTierName": "SkyTrak Essential Plan",
+      "requiredVendorAnnualUsd": 99.99,
+      "oneTimeUnlockUsd": 0,
+      "note": "Built-in communication per Creative Golf manual (p.50), which requires SkyTrak Essential Membership ($99.99/yr verified on skytrakgolf.com/pages/membership). New Creative Golf licenses stopped selling for SkyTrak as of 10/2025; only OTP upgrade to Advanced is available.",
+      "source": {
+        "url": "https://www.skytrakgolf.com/pages/membership",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "ESSENTIAL $99.99 per year"
+      }
+    },
+    {
+      "launchMonitorSlug": "skytrak-launch-monitor",
+      "softwareSlug": "foresight-fsx-play",
+      "supportLevel": "unsupported",
+      "requiredVendorTierName": null,
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Official Foresight FSX Play support lists only Foresight Sports and Bushnell Launch Pro/LPi hardware—not SkyTrak. SkyTrak offers its own Course Play Foresight Pack ($299.99/yr on https://www.skytrakgolf.com/pages/membership) instead of standalone FSX Play.",
+      "source": {
+        "url": "https://support.foresightsports.com/support/software/fsx-play",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Note: This software supports GC3, GC3s, Launch Pro, Launch Pro Indoors, QuadMax, Falcon, GCQuad, GCHawk, and GC2/HMT. A Windows-based PC is required for installation."
+      }
+    },
+    {
+      "launchMonitorSlug": "skytrak-launch-monitor",
+      "softwareSlug": "gspro",
+      "supportLevel": "unsupported",
+      "requiredVendorTierName": null,
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "GSPro does not officially support SkyTrak; unofficial/community connectors are not counted as official compatibility.",
+      "source": {
+        "url": "https://gsprogolf.com/",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "The following Launch Monitors are officially supported. For other launch monitors such as Skytrak, and other launch monitors, please let those companies know you want to play GSPro!"
+      }
+    },
+    {
+      "launchMonitorSlug": "skytrak-launch-monitor",
+      "softwareSlug": "skytrak-course-play",
+      "supportLevel": "native",
+      "requiredVendorTierName": "SkyTrak Core: Foresight (included in Course Play annual fee)",
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Core: Foresight (54 courses, $299.99/yr) is already billed under Course Play softwareAnnualUsd, so requiredVendorAnnualUsd is $0 to avoid double-counting in TCO. Alternative tiers: Essential ($99.99/yr, 1 course), Core: Trackman ($349.99/yr, 58 courses), Elite ($599.99/yr, 100+ courses).",
+      "source": {
+        "url": "https://www.skytrakgolf.com/pages/membership",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "CORE: FORESIGHT $299.99 per year"
       }
     },
     {
@@ -18336,6 +19443,21 @@
         "kind": "official",
         "checkedAt": "2026-12-07",
         "excerpt": "Awesome Golf Tested & Compatible Launch Monitors (27 models)"
+      }
+    },
+    {
+      "launchMonitorSlug": "skytrak-plus",
+      "softwareSlug": "creative-golf-advanced",
+      "supportLevel": "native",
+      "requiredVendorTierName": "SkyTrak Essential Plan",
+      "requiredVendorAnnualUsd": 99.99,
+      "oneTimeUnlockUsd": 0,
+      "note": "Built-in communication per Creative Golf manual (p.50), which requires SkyTrak Essential Membership ($99.99/yr verified on skytrakgolf.com/pages/membership). New Creative Golf licenses stopped selling for SkyTrak as of 10/2025; only OTP upgrade to Advanced is available.",
+      "source": {
+        "url": "https://www.skytrakgolf.com/pages/membership",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "ESSENTIAL $99.99 per year"
       }
     },
     {
@@ -18384,6 +19506,21 @@
       }
     },
     {
+      "launchMonitorSlug": "skytrak-plus",
+      "softwareSlug": "skytrak-course-play",
+      "supportLevel": "native",
+      "requiredVendorTierName": "SkyTrak Core: Foresight (included in Course Play annual fee)",
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Core: Foresight (54 courses, $299.99/yr) is already billed under Course Play softwareAnnualUsd, so requiredVendorAnnualUsd is $0 to avoid double-counting in TCO. Alternative tiers: Essential ($99.99/yr, 1 course), Core: Trackman ($349.99/yr, 58 courses), Elite ($599.99/yr, 100+ courses).",
+      "source": {
+        "url": "https://www.skytrakgolf.com/pages/membership",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "CORE: FORESIGHT $299.99 per year"
+      }
+    },
+    {
       "launchMonitorSlug": "skytrak-st-max",
       "softwareSlug": "awesome-golf",
       "supportLevel": "unsupported",
@@ -18396,6 +19533,21 @@
         "kind": "official",
         "checkedAt": "2026-12-07",
         "excerpt": "Awesome Golf Tested & Compatible Launch Monitors (27 models)"
+      }
+    },
+    {
+      "launchMonitorSlug": "skytrak-st-max",
+      "softwareSlug": "creative-golf-advanced",
+      "supportLevel": "native",
+      "requiredVendorTierName": "SkyTrak Essential Plan",
+      "requiredVendorAnnualUsd": 99.99,
+      "oneTimeUnlockUsd": 0,
+      "note": "Creative Golf Install Manual (ver. 3.2.005, p.3) names 'Skytrak Max (all only for OTP - Upgrade to Advanced)' rather than the full 'ST MAX' label; requires SkyTrak Essential Membership ($99.99/yr verified on skytrakgolf.com/pages/membership). New SkyTrak Creative Golf licenses stopped selling 10/2025.",
+      "source": {
+        "url": "https://www.skytrakgolf.com/pages/membership",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "ESSENTIAL $99.99 per year"
       }
     },
     {
@@ -18441,6 +19593,21 @@
         "kind": "official",
         "checkedAt": "2026-12-07",
         "excerpt": "GSPro Official Supported Launch Monitors (33 models) & Vendor Subscription Requirements"
+      }
+    },
+    {
+      "launchMonitorSlug": "skytrak-st-max",
+      "softwareSlug": "skytrak-course-play",
+      "supportLevel": "native",
+      "requiredVendorTierName": "SkyTrak Core: Foresight (included in Course Play annual fee)",
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Core: Foresight (54 courses, $299.99/yr) is already billed under Course Play softwareAnnualUsd, so requiredVendorAnnualUsd is $0 to avoid double-counting in TCO. Alternative tiers: Essential ($99.99/yr, 1 course), Core: Trackman ($349.99/yr, 58 courses), Elite ($599.99/yr, 100+ courses).",
+      "source": {
+        "url": "https://www.skytrakgolf.com/pages/membership",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "CORE: FORESIGHT $299.99 per year"
       }
     },
     {
@@ -18456,6 +19623,21 @@
         "kind": "official",
         "checkedAt": "2026-12-07",
         "excerpt": "Launch Monitor Subscriptions & Add-Ons required for Awesome Golf"
+      }
+    },
+    {
+      "launchMonitorSlug": "square-golf-he",
+      "softwareSlug": "creative-golf-advanced",
+      "supportLevel": "native",
+      "requiredVendorTierName": null,
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Added in Creative Golf Advanced 3.1; Home edition is explicitly listed as seamlessly integrated on the official devices page.",
+      "source": {
+        "url": "https://creativegolf.com/devices/",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Featuring the indoor-focused Home edition and the versatile, four-camera Omni model for both indoor and outdoor use, these devices deliver comprehensive ball and club data."
       }
     },
     {
@@ -18520,6 +19702,21 @@
     },
     {
       "launchMonitorSlug": "square-golf-omni",
+      "softwareSlug": "creative-golf-advanced",
+      "supportLevel": "native",
+      "requiredVendorTierName": null,
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Added in Creative Golf Advanced 3.1; four-camera Omni model is explicitly listed as seamlessly integrated on the official devices page.",
+      "source": {
+        "url": "https://creativegolf.com/devices/",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Featuring the indoor-focused Home edition and the versatile, four-camera Omni model for both indoor and outdoor use"
+      }
+    },
+    {
+      "launchMonitorSlug": "square-golf-omni",
       "softwareSlug": "e6-connect",
       "supportLevel": "native",
       "requiredVendorTierName": null,
@@ -18561,6 +19758,21 @@
         "kind": "official",
         "checkedAt": "2026-12-07",
         "excerpt": "GSPro Official Supported Launch Monitors (33 models) & Vendor Subscription Requirements"
+      }
+    },
+    {
+      "launchMonitorSlug": "swing-caddie-sc200-plus",
+      "softwareSlug": "awesome-golf",
+      "supportLevel": "unsupported",
+      "requiredVendorTierName": null,
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Awesome Golf's official launch monitor directory lists every supported consumer model brand by brand (Bushnell, FlightScope, Foresight Sports, Garmin, Par Breaker, ProTee, Rapsodo, Square Golf, and Uneekor) and does not include Voice Caddie or Swing Caddie SC200 Plus.",
+      "source": {
+        "url": "https://www.awesome-golf.com/en/launch-monitors",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Every model Awesome Golf connects to, brand by brand. Pick yours to see how it works with Awesome Golf Simulator."
       }
     },
     {
@@ -18664,7 +19876,7 @@
       "source": {
         "url": "https://voicecaddie.com/products/swing-caddie-sc300i",
         "kind": "official",
-        "checkedAt": "2026-12-08",
+        "checkedAt": "2026-12-19",
         "excerpt": "No. The SC300i does not work other simulator apps."
       }
     },
@@ -18895,6 +20107,21 @@
     },
     {
       "launchMonitorSlug": "uneekor-eye-mini",
+      "softwareSlug": "creative-golf-advanced",
+      "supportLevel": "official_bridge",
+      "requiredVendorTierName": "Uneekor Pro Package",
+      "requiredVendorAnnualUsd": 199,
+      "oneTimeUnlockUsd": 0,
+      "note": "Creative Golf manual (p.3 & p.33) lists Eye Mini via the Uneekor Launcher Third Party Connector; Uneekor memberships page specifies Pro ($199/yr) or higher includes Third-party software.",
+      "source": {
+        "url": "https://uneekor.com/en-us/discover/software-and-memberships",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Pro Play like a pro with the additional freedom to explore a variety of world-class courses. $199 Per year, billed annually. Everything in Player, plus: Third-party software"
+      }
+    },
+    {
+      "launchMonitorSlug": "uneekor-eye-mini",
       "softwareSlug": "e6-connect",
       "supportLevel": "native",
       "requiredVendorTierName": "Uneekor Pro Package",
@@ -18940,31 +20167,46 @@
     },
     {
       "launchMonitorSlug": "uneekor-eye-mini",
+      "softwareSlug": "uneekor-gameday",
+      "supportLevel": "native",
+      "requiredVendorTierName": "Player (Free)",
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Runs natively on Windows PC with two displays required. Standalone GAMEDAY ($199/yr) is billed as softwareAnnualUsd, so no extra paid Uneekor membership is required beyond the free Player tier (GAMEDAY is also bundled in Ultimate $599/yr and Ultimate+ $699/yr).",
+      "source": {
+        "url": "https://uneekor.com/en-us/discover/software-and-memberships/gameday",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Get GAMEDAY for $199 per year in MyUneekor, or play it as part of an Ultimate or Ultimate+ package."
+      }
+    },
+    {
+      "launchMonitorSlug": "uneekor-eye-mini",
       "softwareSlug": "uneekor-refine-plus",
       "supportLevel": "native",
       "requiredVendorTierName": null,
       "requiredVendorAnnualUsd": 0,
       "oneTimeUnlockUsd": 0,
-      "note": "Refine+ (20 courses) is bundled directly inside Uneekor's $399/yr Champion membership (which also includes the 3rd-party connector).",
+      "note": "Refine+ (20 courses) runs on Windows PC via Uneekor Launcher and is bundled inside Uneekor's $399/yr Champion membership (recorded as softwareAnnualUsd).",
       "source": {
-        "url": "https://uneekor.com/en-us/discover/software-and-memberships",
+        "url": "https://uneekor.com/en-us/discover/software-and-memberships/refine",
         "kind": "official",
-        "checkedAt": "2026-12-07",
-        "excerpt": "Pro ($199/yr) or higher membership is required for connection to third-party golf software"
+        "checkedAt": "2026-12-19",
+        "excerpt": "REFINE and REFINE+ now run in a single app. REFINE includes 5 courses, and REFINE+ expands your library to 20."
       }
     },
     {
       "launchMonitorSlug": "uneekor-eye-mini",
       "softwareSlug": "uneekor-view",
       "supportLevel": "native",
-      "requiredVendorTierName": null,
+      "requiredVendorTierName": "Player (Free)",
       "requiredVendorAnnualUsd": 0,
       "oneTimeUnlockUsd": 0,
-      "note": "This native compatibility rule records VIEW Air on iPadOS; Uneekor's official iPad requirements specify EYE MINI only. Windows VIEW is a separate PC path.",
+      "note": "Includes both Windows VIEW (free Player tier) and VIEW Air on iPadOS; Uneekor's official iPad requirements specify EYE MINI only.",
       "source": {
         "url": "https://uneekor.com/en-us/help-center/pre-purchase-and-setup/what-are-the-system-requirements-to-use-uneekor-simulators-software",
         "kind": "official",
-        "checkedAt": "2026-12-08",
+        "checkedAt": "2026-12-19",
         "excerpt": "§For EYE MINI launch monitor only; iPad sold separately"
       }
     },
@@ -19030,17 +20272,47 @@
     },
     {
       "launchMonitorSlug": "uneekor-eye-mini-core",
+      "softwareSlug": "uneekor-gameday",
+      "supportLevel": "native",
+      "requiredVendorTierName": "Player (Free)",
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Runs natively on Windows PC with two displays required using ball data out of the box. Standalone GAMEDAY (US$199/yr) is billed as softwareAnnualUsd (also included in Ultimate $599/yr, and new units include a free 3-month Ultimate trial). Optional one-time US$1,500 Club Data Unlock adds club metrics and Club Optix.",
+      "source": {
+        "url": "https://uneekor.com/en-us/products/eye-mini-core-standalone",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Every Uneekor launch monitor includes the Player Package, which gives you all the essential tools to start your golf simulation journey. To unlock additional features such as REFINE, AI Trainer, and GAMEDAY, a subscription upgrade is required."
+      }
+    },
+    {
+      "launchMonitorSlug": "uneekor-eye-mini-core",
       "softwareSlug": "uneekor-refine-plus",
       "supportLevel": "native",
       "requiredVendorTierName": null,
       "requiredVendorAnnualUsd": 0,
-      "oneTimeUnlockUsd": 1500,
-      "note": "Refine+ (20 courses) is bundled directly inside Uneekor's $399/yr Champion membership (which also includes the 3rd-party connector).",
+      "oneTimeUnlockUsd": 0,
+      "note": "Refine+ (20 courses) runs on Windows PC via Uneekor Launcher using ball data out of the box and is bundled inside Uneekor's $399/yr Champion membership (recorded as softwareAnnualUsd). Optional one-time US$1,500 Club Data Unlock adds club metrics and Club Optix.",
       "source": {
-        "url": "https://uneekor.com/en-us/discover/software-and-memberships",
+        "url": "https://uneekor.com/en-us/products/eye-mini-core-standalone",
         "kind": "official",
-        "checkedAt": "2026-12-07",
-        "excerpt": "Pro ($199/yr) or higher membership is required for connection to third-party golf software"
+        "checkedAt": "2026-12-19",
+        "excerpt": "To unlock additional features such as REFINE, AI Trainer, and GAMEDAY, a subscription upgrade is required."
+      }
+    },
+    {
+      "launchMonitorSlug": "uneekor-eye-mini-core",
+      "softwareSlug": "uneekor-view",
+      "supportLevel": "native",
+      "requiredVendorTierName": "Player (Free)",
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Windows VIEW virtual driving range is included free with the Player tier (VIEW Air on iPadOS is EYE MINI only). Ball data works out of the box; optional one-time US$1,500 Club Data Unlock adds club metrics and Club Optix (per archived eye-mini-core-standalone page).",
+      "source": {
+        "url": "https://uneekor.com/en-us/products/eye-mini-core-standalone",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Every Uneekor launch monitor includes the Player Package, which gives you all the essential tools to start your golf simulation journey."
       }
     },
     {
@@ -19056,6 +20328,21 @@
         "kind": "official",
         "checkedAt": "2026-12-07",
         "excerpt": "Awesome Golf Tested & Compatible Launch Monitors (27 models)"
+      }
+    },
+    {
+      "launchMonitorSlug": "uneekor-eye-mini-lite",
+      "softwareSlug": "creative-golf-advanced",
+      "supportLevel": "official_bridge",
+      "requiredVendorTierName": "Uneekor Pro Package",
+      "requiredVendorAnnualUsd": 199,
+      "oneTimeUnlockUsd": 0,
+      "note": "Creative Golf manual (p.3 & p.33) lists Eye Mini Lite via the Uneekor Launcher Third Party Connector; Uneekor memberships page specifies Pro ($199/yr) or higher includes Third-party software.",
+      "source": {
+        "url": "https://uneekor.com/en-us/discover/software-and-memberships",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Pro Play like a pro with the additional freedom to explore a variety of world-class courses. $199 Per year, billed annually. Everything in Player, plus: Third-party software"
       }
     },
     {
@@ -19105,17 +20392,47 @@
     },
     {
       "launchMonitorSlug": "uneekor-eye-mini-lite",
+      "softwareSlug": "uneekor-gameday",
+      "supportLevel": "native",
+      "requiredVendorTierName": "Player (Free)",
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Runs natively on Windows PC with two displays required. Standalone GAMEDAY ($199/yr) is billed as softwareAnnualUsd, so no extra paid Uneekor membership is required beyond the free Player tier (GAMEDAY is also bundled in Ultimate $599/yr and Ultimate+ $699/yr).",
+      "source": {
+        "url": "https://uneekor.com/en-us/discover/software-and-memberships/gameday",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Get GAMEDAY for $199 per year in MyUneekor, or play it as part of an Ultimate or Ultimate+ package."
+      }
+    },
+    {
+      "launchMonitorSlug": "uneekor-eye-mini-lite",
       "softwareSlug": "uneekor-refine-plus",
       "supportLevel": "native",
       "requiredVendorTierName": null,
       "requiredVendorAnnualUsd": 0,
       "oneTimeUnlockUsd": 0,
-      "note": "Refine+ (20 courses) is bundled directly inside Uneekor's $399/yr Champion membership (which also includes the 3rd-party connector).",
+      "note": "Refine+ (20 courses) runs on Windows PC via Uneekor Launcher and is bundled inside Uneekor's $399/yr Champion membership (recorded as softwareAnnualUsd).",
       "source": {
-        "url": "https://uneekor.com/en-us/discover/software-and-memberships",
+        "url": "https://uneekor.com/en-us/discover/software-and-memberships/refine",
         "kind": "official",
-        "checkedAt": "2026-12-07",
-        "excerpt": "Pro ($199/yr) or higher membership is required for connection to third-party golf software"
+        "checkedAt": "2026-12-19",
+        "excerpt": "REFINE and REFINE+ now run in a single app. REFINE includes 5 courses, and REFINE+ expands your library to 20."
+      }
+    },
+    {
+      "launchMonitorSlug": "uneekor-eye-mini-lite",
+      "softwareSlug": "uneekor-view",
+      "supportLevel": "native",
+      "requiredVendorTierName": "Player (Free)",
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Windows VIEW virtual driving range is included free with the Player tier (VIEW Air on iPadOS is EYE MINI only).",
+      "source": {
+        "url": "https://uneekor.com/en-us/discover/software-and-memberships/view",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Yes. VIEW comes standard with every Uneekor launch monitor."
       }
     },
     {
@@ -19131,6 +20448,21 @@
         "kind": "official",
         "checkedAt": "2026-12-07",
         "excerpt": "Awesome Golf Tested & Compatible Launch Monitors (27 models)"
+      }
+    },
+    {
+      "launchMonitorSlug": "uneekor-eye-xo",
+      "softwareSlug": "creative-golf-advanced",
+      "supportLevel": "official_bridge",
+      "requiredVendorTierName": "Uneekor Pro Package",
+      "requiredVendorAnnualUsd": 199,
+      "oneTimeUnlockUsd": 0,
+      "note": "Creative Golf manual (p.3 & p.33) lists Eye XO via the Uneekor Launcher Third Party Connector; Uneekor memberships page specifies Pro ($199/yr) or higher includes Third-party software.",
+      "source": {
+        "url": "https://uneekor.com/en-us/discover/software-and-memberships",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Pro Play like a pro with the additional freedom to explore a variety of world-class courses. $199 Per year, billed annually. Everything in Player, plus: Third-party software"
       }
     },
     {
@@ -19180,17 +20512,47 @@
     },
     {
       "launchMonitorSlug": "uneekor-eye-xo",
+      "softwareSlug": "uneekor-gameday",
+      "supportLevel": "native",
+      "requiredVendorTierName": "Player (Free)",
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Runs natively on Windows PC with two displays required. Standalone GAMEDAY ($199/yr) is billed as softwareAnnualUsd, so no extra paid Uneekor membership is required beyond the free Player tier (GAMEDAY is also bundled in Ultimate $599/yr and Ultimate+ $699/yr).",
+      "source": {
+        "url": "https://uneekor.com/en-us/discover/software-and-memberships/gameday",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Get GAMEDAY for $199 per year in MyUneekor, or play it as part of an Ultimate or Ultimate+ package."
+      }
+    },
+    {
+      "launchMonitorSlug": "uneekor-eye-xo",
       "softwareSlug": "uneekor-refine-plus",
       "supportLevel": "native",
       "requiredVendorTierName": null,
       "requiredVendorAnnualUsd": 0,
       "oneTimeUnlockUsd": 0,
-      "note": "Refine+ (20 courses) is bundled directly inside Uneekor's $399/yr Champion membership (which also includes the 3rd-party connector).",
+      "note": "Refine+ (20 courses) runs on Windows PC via Uneekor Launcher and is bundled inside Uneekor's $399/yr Champion membership (recorded as softwareAnnualUsd).",
       "source": {
-        "url": "https://uneekor.com/en-us/discover/software-and-memberships",
+        "url": "https://uneekor.com/en-us/discover/software-and-memberships/refine",
         "kind": "official",
-        "checkedAt": "2026-12-07",
-        "excerpt": "Pro ($199/yr) or higher membership is required for connection to third-party golf software"
+        "checkedAt": "2026-12-19",
+        "excerpt": "REFINE and REFINE+ now run in a single app. REFINE includes 5 courses, and REFINE+ expands your library to 20."
+      }
+    },
+    {
+      "launchMonitorSlug": "uneekor-eye-xo",
+      "softwareSlug": "uneekor-view",
+      "supportLevel": "native",
+      "requiredVendorTierName": "Player (Free)",
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Windows VIEW virtual driving range is included free with the Player tier (VIEW Air on iPadOS is EYE MINI only).",
+      "source": {
+        "url": "https://uneekor.com/en-us/discover/software-and-memberships/view",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Yes. VIEW comes standard with every Uneekor launch monitor."
       }
     },
     {
@@ -19206,6 +20568,21 @@
         "kind": "official",
         "checkedAt": "2026-12-07",
         "excerpt": "Awesome Golf Tested & Compatible Launch Monitors (27 models)"
+      }
+    },
+    {
+      "launchMonitorSlug": "uneekor-eye-xo2",
+      "softwareSlug": "creative-golf-advanced",
+      "supportLevel": "official_bridge",
+      "requiredVendorTierName": "Uneekor Pro Package",
+      "requiredVendorAnnualUsd": 199,
+      "oneTimeUnlockUsd": 0,
+      "note": "Creative Golf manual (p.3 & p.33) lists Eye XO2 via the Uneekor Launcher Third Party Connector; Uneekor memberships page specifies Pro ($199/yr) or higher includes Third-party software.",
+      "source": {
+        "url": "https://uneekor.com/en-us/discover/software-and-memberships",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Pro Play like a pro with the additional freedom to explore a variety of world-class courses. $199 Per year, billed annually. Everything in Player, plus: Third-party software"
       }
     },
     {
@@ -19255,17 +20632,47 @@
     },
     {
       "launchMonitorSlug": "uneekor-eye-xo2",
+      "softwareSlug": "uneekor-gameday",
+      "supportLevel": "native",
+      "requiredVendorTierName": "Player (Free)",
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Runs natively on Windows PC with two displays required. Standalone GAMEDAY ($199/yr) is billed as softwareAnnualUsd, so no extra paid Uneekor membership is required beyond the free Player tier (GAMEDAY is also bundled in Ultimate $599/yr and Ultimate+ $699/yr).",
+      "source": {
+        "url": "https://uneekor.com/en-us/discover/software-and-memberships/gameday",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Get GAMEDAY for $199 per year in MyUneekor, or play it as part of an Ultimate or Ultimate+ package."
+      }
+    },
+    {
+      "launchMonitorSlug": "uneekor-eye-xo2",
       "softwareSlug": "uneekor-refine-plus",
       "supportLevel": "native",
       "requiredVendorTierName": null,
       "requiredVendorAnnualUsd": 0,
       "oneTimeUnlockUsd": 0,
-      "note": "Refine+ (20 courses) is bundled directly inside Uneekor's $399/yr Champion membership (which also includes the 3rd-party connector).",
+      "note": "Refine+ (20 courses) runs on Windows PC via Uneekor Launcher and is bundled inside Uneekor's $399/yr Champion membership (recorded as softwareAnnualUsd).",
       "source": {
-        "url": "https://uneekor.com/en-us/discover/software-and-memberships",
+        "url": "https://uneekor.com/en-us/discover/software-and-memberships/refine",
         "kind": "official",
-        "checkedAt": "2026-12-07",
-        "excerpt": "Pro ($199/yr) or higher membership is required for connection to third-party golf software"
+        "checkedAt": "2026-12-19",
+        "excerpt": "REFINE and REFINE+ now run in a single app. REFINE includes 5 courses, and REFINE+ expands your library to 20."
+      }
+    },
+    {
+      "launchMonitorSlug": "uneekor-eye-xo2",
+      "softwareSlug": "uneekor-view",
+      "supportLevel": "native",
+      "requiredVendorTierName": "Player (Free)",
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Windows VIEW virtual driving range is included free with the Player tier (VIEW Air on iPadOS is EYE MINI only).",
+      "source": {
+        "url": "https://uneekor.com/en-us/discover/software-and-memberships/view",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Yes. VIEW comes standard with every Uneekor launch monitor."
       }
     },
     {
@@ -19281,6 +20688,21 @@
         "kind": "official",
         "checkedAt": "2026-12-07",
         "excerpt": "Awesome Golf Tested & Compatible Launch Monitors (27 models)"
+      }
+    },
+    {
+      "launchMonitorSlug": "uneekor-eye-xr",
+      "softwareSlug": "creative-golf-advanced",
+      "supportLevel": "official_bridge",
+      "requiredVendorTierName": "Uneekor Pro Package",
+      "requiredVendorAnnualUsd": 199,
+      "oneTimeUnlockUsd": 0,
+      "note": "Creative Golf manual (p.3 & p.33) lists Eye XR via the Uneekor Launcher Third Party Connector; Uneekor memberships page specifies Pro ($199/yr) or higher includes Third-party software.",
+      "source": {
+        "url": "https://uneekor.com/en-us/discover/software-and-memberships",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Pro Play like a pro with the additional freedom to explore a variety of world-class courses. $199 Per year, billed annually. Everything in Player, plus: Third-party software"
       }
     },
     {
@@ -19330,17 +20752,47 @@
     },
     {
       "launchMonitorSlug": "uneekor-eye-xr",
+      "softwareSlug": "uneekor-gameday",
+      "supportLevel": "native",
+      "requiredVendorTierName": "Player (Free)",
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Runs natively on Windows PC with two displays required. Standalone GAMEDAY ($199/yr) is billed as softwareAnnualUsd, so no extra paid Uneekor membership is required beyond the free Player tier (GAMEDAY is also bundled in Ultimate $599/yr and Ultimate+ $699/yr).",
+      "source": {
+        "url": "https://uneekor.com/en-us/discover/software-and-memberships/gameday",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Get GAMEDAY for $199 per year in MyUneekor, or play it as part of an Ultimate or Ultimate+ package."
+      }
+    },
+    {
+      "launchMonitorSlug": "uneekor-eye-xr",
       "softwareSlug": "uneekor-refine-plus",
       "supportLevel": "native",
       "requiredVendorTierName": null,
       "requiredVendorAnnualUsd": 0,
       "oneTimeUnlockUsd": 0,
-      "note": "Refine+ (20 courses) is bundled directly inside Uneekor's $399/yr Champion membership (which also includes the 3rd-party connector).",
+      "note": "Refine+ (20 courses) runs on Windows PC via Uneekor Launcher and is bundled inside Uneekor's $399/yr Champion membership (recorded as softwareAnnualUsd).",
       "source": {
-        "url": "https://uneekor.com/en-us/discover/software-and-memberships",
+        "url": "https://uneekor.com/en-us/discover/software-and-memberships/refine",
         "kind": "official",
-        "checkedAt": "2026-12-07",
-        "excerpt": "Pro ($199/yr) or higher membership is required for connection to third-party golf software"
+        "checkedAt": "2026-12-19",
+        "excerpt": "REFINE and REFINE+ now run in a single app. REFINE includes 5 courses, and REFINE+ expands your library to 20."
+      }
+    },
+    {
+      "launchMonitorSlug": "uneekor-eye-xr",
+      "softwareSlug": "uneekor-view",
+      "supportLevel": "native",
+      "requiredVendorTierName": "Player (Free)",
+      "requiredVendorAnnualUsd": 0,
+      "oneTimeUnlockUsd": 0,
+      "note": "Windows VIEW virtual driving range is included free with the Player tier (VIEW Air on iPadOS is EYE MINI only).",
+      "source": {
+        "url": "https://uneekor.com/en-us/discover/software-and-memberships/view",
+        "kind": "official",
+        "checkedAt": "2026-12-19",
+        "excerpt": "Yes. VIEW comes standard with every Uneekor launch monitor."
       }
     }
   ],
@@ -19730,6 +21182,38 @@
       "productBSlug": "benq-ah700st",
       "headline": "Optoma GT2000HDR vs. BenQ AH700ST: Mounting Distance and Brightness",
       "updatedAt": "2026-12-12"
+    },
+    {
+      "slug": "gspro-vs-foresight-premier",
+      "category": "software",
+      "productASlug": "gspro",
+      "productBSlug": "foresight-premier",
+      "headline": "GSPro vs. Foresight Premier: 3-Year Cost, GPU Needs & Silver Tier Rules",
+      "updatedAt": "2026-12-19"
+    },
+    {
+      "slug": "gspro-vs-skytrak-course-play",
+      "category": "software",
+      "productASlug": "gspro",
+      "productBSlug": "skytrak-course-play",
+      "headline": "GSPro vs. SkyTrak Course Play: Platform Support & 3-Year Software Cost",
+      "updatedAt": "2026-12-19"
+    },
+    {
+      "slug": "creative-golf-advanced-vs-gspro",
+      "category": "software",
+      "productASlug": "creative-golf-advanced",
+      "productBSlug": "gspro",
+      "headline": "Creative Golf Advanced vs. GSPro: $500 Buyout vs. $250/Yr & Device Support",
+      "updatedAt": "2026-12-19"
+    },
+    {
+      "slug": "creative-golf-advanced-vs-e6-connect",
+      "category": "software",
+      "productASlug": "creative-golf-advanced",
+      "productBSlug": "e6-connect",
+      "headline": "Creative Golf Advanced vs. E6 Connect: 200+ Courses & Hardware Bridges",
+      "updatedAt": "2026-12-19"
     }
   ],
   "guides": [
